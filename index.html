@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>台灣今日大事・地圖時間軸 | Taiwan Daily News Map</title>
+  <meta name="description" content="即時彙整台灣各大新聞來源，以互動式地圖與時間軸呈現今日全台各地大事。" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="topbar-brand">
+        <div class="brand-mark" aria-hidden="true">TW</div>
+        <div>
+          <h1>台灣今日大事・地圖時間軸</h1>
+          <p class="subtitle" id="meta-subtitle">載入新聞資料中…</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="search-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="search-input" type="search" placeholder="搜尋關鍵字、縣市或新聞…" aria-label="搜尋新聞" />
+        </div>
+
+        <label class="toggle-chip" title="隱藏未指定明確縣市的綜合新聞">
+          <input type="checkbox" id="exact-geo-only" />
+          <span>僅顯示明確地點</span>
+        </label>
+
+        <button id="reset-view-btn" class="btn-secondary" type="button" title="重置台灣全覽視角">
+          全覽台灣
+        </button>
+      </div>
+    </header>
+
+    <nav class="filter-bar" aria-label="新聞分類與地區篩選">
+      <div class="category-pills" id="category-pills">
+        <button class="pill active" data-category="ALL" type="button">全部</button>
+        <button class="pill" data-category="地方" type="button">地方</button>
+        <button class="pill" data-category="政治" type="button">政治</button>
+        <button class="pill" data-category="社會" type="button">社會</button>
+        <button class="pill" data-category="財經" type="button">財經</button>
+        <button class="pill" data-category="生活" type="button">生活</button>
+        <button class="pill" data-category="科技" type="button">科技</button>
+        <button class="pill" data-category="焦點" type="button">焦點</button>
+      </div>
+
+      <div class="filter-right">
+        <select id="region-select" class="select-input" aria-label="依縣市篩選">
+          <option value="ALL">所有地區</option>
+        </select>
+        <span class="count-badge" id="visible-count">0 則事件</span>
+      </div>
+    </nav>
+
+    <main class="workspace">
+      <section class="map-pane" aria-label="台灣新聞地圖">
+        <div id="map"></div>
+        <div class="map-legend" id="map-legend">
+          <span class="legend-item"><i class="dot cat-地方"></i>地方</span>
+          <span class="legend-item"><i class="dot cat-政治"></i>政治</span>
+          <span class="legend-item"><i class="dot cat-社會"></i>社會</span>
+          <span class="legend-item"><i class="dot cat-財經"></i>財經</span>
+          <span class="legend-item"><i class="dot cat-生活"></i>生活</span>
+          <span class="legend-item"><i class="dot cat-科技"></i>科技</span>
+        </div>
+      </section>
+
+      <aside class="timeline-pane" aria-label="新聞時間軸列表">
+        <div class="timeline-header">
+          <h2>時間軸快訊</h2>
+          <button id="sort-order-btn" class="btn-text" type="button" title="切換排序方向">
+            最新優先 ↓
+          </button>
+        </div>
+        <div class="timeline-list" id="timeline-list">
+          <div class="empty-state">正在載入今日新聞…</div>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="scrubber-bar" aria-label="時間軸播放器">
+      <button id="play-btn" class="btn-play" type="button">
+        <span id="play-icon">▶</span>
+        <span id="play-label">播放今日時間軸</span>
+      </button>
+
+      <button id="all-hours-btn" class="btn-chip active" type="button">全時段</button>
+
+      <div class="slider-wrap">
+        <input
+          id="hour-slider"
+          type="range"
+          min="0"
+          max="23"
+          value="23"
+          step="1"
+          aria-label="選擇時間（小時）"
+        />
+        <div class="slider-ticks" aria-hidden="true">
+          <span>00:00</span>
+          <span>06:00</span>
+          <span>12:00</span>
+          <span>18:00</span>
+          <span>23:59</span>
+        </div>
+      </div>
+
+      <div class="scrubber-status" id="scrubber-status">顯示全部時段</div>
+    </footer>
+  </div>
+
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script src="app.js"></script>
+</body>
+</html>
