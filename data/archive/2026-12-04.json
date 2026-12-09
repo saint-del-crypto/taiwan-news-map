@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-04",
+ "count": 2,
+ "events": [
+  {
+   "id": "3ce461d37015",
+   "title": "馬斯克批黃仁勳參院聽證會是「作秀」 稱政客只想製造話題",
+   "summary": "輝達執行長黃仁勳3日出席美國聯邦參議院聽證會，遭兩黨參議員輪番質問。美國太空探索科技公司（SpaceX）與特斯拉（Tesla）執行長馬斯克批評，聽證會只不過是為了「製造媒體話題」而上演的一場秀。",
+   "link": "https://www.cna.com.tw/news/aopl/202612040168.aspx",
+   "link_type": "direct",
+   "source": "中央社",
+   "sources": [],
+   "category": "科技",
+   "published_at": "2026-12-04T15:51:56+08:00",
+   "date": "2026-12-04",
+   "time": "15:51",
+   "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "556e0518d468",
+   "title": "輝達晶片走私風波 中國取得管道及國產技術進展受關注",
+   "summary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）3日坦承，公司人工智慧（AI）高階晶片遭走私至海外，外界也日益關注中國如何取得美國高階運算硬體。",
+   "link": "https://www.cna.com.tw/news/ait/202612040141.aspx",
+   "link_type": "direct",
+   "source": "中央社",
+   "sources": [],
+   "category": "科技",
+   "published_at": "2026-12-04T14:42:58+08:00",
+   "date": "2026-12-04",
+   "time": "14:42",
+   "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  }
+ ]
+}

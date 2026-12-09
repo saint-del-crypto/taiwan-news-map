@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台灣今日大事・地圖時間軸 | Taiwan Daily News Map</title>
-  <meta name="description" content="即時彙整台灣各大新聞來源，以互動式地圖與時間軸呈現今日全台各地大事。" />
+  <title>台灣新聞地圖・即時時間軸 | Taiwan News Map</title>
+  <meta name="description" content="彙整中央社、自由時報、公視、ETtoday 等台灣新聞來源，以互動聚合地圖與精準日期時間軸呈現全台各地事件與全國焦點。" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,6 +16,18 @@
     integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
     crossorigin=""
   />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    integrity="sha256-YU3qCpj/P06tdPBJGPax0bm6Q1wltfwjsho5TR4+TYc="
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    integrity="sha256-YSWCMtmNZNwqex4CEw1nQhvFub2lmU7vcCKP+XVwwXA="
+    crossorigin=""
+  />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -23,9 +35,31 @@
     <header class="topbar">
       <div class="topbar-brand">
         <div class="brand-mark" aria-hidden="true">TW</div>
-        <div>
-          <h1>台灣今日大事・地圖時間軸</h1>
-          <p class="subtitle" id="meta-subtitle">載入新聞資料中…</p>
+        <div class="brand-text">
+          <h1>台灣新聞地圖・即時時間軸</h1>
+          <div class="subtitle-row">
+            <p class="subtitle" id="meta-subtitle">載入新聞資料中…</p>
+            <div class="feed-status-wrap">
+              <button
+                id="feed-status-btn"
+                class="status-pill"
+                type="button"
+                aria-expanded="false"
+                aria-controls="feed-status-popover"
+                hidden
+              >
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="feed-status-label">來源狀態</span>
+              </button>
+              <div id="feed-status-popover" class="status-popover" role="dialog" aria-label="資料來源健康狀態" hidden>
+                <div class="status-popover-head">
+                  <strong>資料來源狀態</strong>
+                  <span id="feed-status-summary"></span>
+                </div>
+                <ul id="feed-status-list" class="status-popover-list"></ul>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -35,13 +69,12 @@
             <circle cx="11" cy="11" r="8"></circle>
             <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
           </svg>
-          <input id="search-input" type="search" placeholder="搜尋關鍵字、縣市或新聞…" aria-label="搜尋新聞" />
+          <input id="search-input" type="search" placeholder="搜尋關鍵字、縣市、來源…" aria-label="搜尋新聞" />
         </div>
 
-        <label class="toggle-chip" title="隱藏未指定明確縣市的綜合新聞">
-          <input type="checkbox" id="exact-geo-only" />
-          <span>僅顯示明確地點</span>
-        </label>
+        <select id="date-select" class="select-input date-select" aria-label="選擇日期範圍">
+          <option value="RECENT">近 72 小時</option>
+        </select>
 
         <button id="reset-view-btn" class="btn-secondary" type="button" title="重置台灣全覽視角">
           全覽台灣
@@ -58,62 +91,108 @@
         <button class="pill" data-category="財經" type="button">財經</button>
         <button class="pill" data-category="生活" type="button">生活</button>
         <button class="pill" data-category="科技" type="button">科技</button>
+        <button class="pill" data-category="國際" type="button">國際</button>
+        <button class="pill" data-category="運動" type="button">運動</button>
+        <button class="pill" data-category="娛樂" type="button">娛樂</button>
         <button class="pill" data-category="焦點" type="button">焦點</button>
       </div>
 
       <div class="filter-right">
         <select id="region-select" class="select-input" aria-label="依縣市篩選">
-          <option value="ALL">所有地區</option>
+          <option value="ALL">所有縣市</option>
         </select>
-        <span class="count-badge" id="visible-count">0 則事件</span>
+        <span class="count-badge" id="visible-count" aria-live="polite">0 則事件</span>
       </div>
     </nav>
 
     <main class="workspace">
       <section class="map-pane" aria-label="台灣新聞地圖">
         <div id="map"></div>
-        <div class="map-legend" id="map-legend">
+
+        <div class="map-toolbar" aria-label="底圖樣式切換">
+          <button class="map-style-btn active" data-style="topo" type="button">標準</button>
+          <button class="map-style-btn" data-style="gray" type="button">極簡</button>
+          <button class="map-style-btn" data-style="nlsc" type="button">中文</button>
+        </div>
+
+        <div class="map-toast" id="map-toast" role="status" aria-live="polite" hidden></div>
+
+        <div class="map-stats-chip" id="map-stats-chip" aria-live="polite">
+          地圖定位 <strong id="map-pinned-count">0</strong> 則 · 全國焦點 <strong id="map-national-count">0</strong> 則
+        </div>
+
+        <div class="map-legend" id="map-legend" aria-label="分類圖例">
           <span class="legend-item"><i class="dot cat-地方"></i>地方</span>
           <span class="legend-item"><i class="dot cat-政治"></i>政治</span>
           <span class="legend-item"><i class="dot cat-社會"></i>社會</span>
           <span class="legend-item"><i class="dot cat-財經"></i>財經</span>
           <span class="legend-item"><i class="dot cat-生活"></i>生活</span>
           <span class="legend-item"><i class="dot cat-科技"></i>科技</span>
+          <span class="legend-item"><i class="dot cat-國際"></i>國際</span>
+          <span class="legend-item"><i class="dot cat-運動"></i>運動</span>
+          <span class="legend-item"><i class="dot cat-娛樂"></i>娛樂</span>
+          <span class="legend-item"><i class="dot cat-焦點"></i>焦點</span>
         </div>
       </section>
 
       <aside class="timeline-pane" aria-label="新聞時間軸列表">
         <div class="timeline-header">
-          <h2>時間軸快訊</h2>
+          <div class="scope-tabs" id="scope-tabs" role="tablist" aria-label="事件範圍切換">
+            <span class="scope-slider" id="scope-slider" aria-hidden="true"></span>
+            <button class="scope-tab active" data-scope="all" role="tab" aria-selected="true" type="button">
+              全部 <span class="tab-count" id="tab-count-all">0</span>
+            </button>
+            <button class="scope-tab" data-scope="mapped" role="tab" aria-selected="false" type="button">
+              地圖定位 <span class="tab-count" id="tab-count-mapped">0</span>
+            </button>
+            <button class="scope-tab" data-scope="national" role="tab" aria-selected="false" type="button">
+              全國焦點 <span class="tab-count" id="tab-count-national">0</span>
+            </button>
+          </div>
+
           <button id="sort-order-btn" class="btn-text" type="button" title="切換排序方向">
             最新優先 ↓
           </button>
         </div>
+
         <div class="timeline-list" id="timeline-list">
-          <div class="empty-state">正在載入今日新聞…</div>
+          <div class="skeleton-stack" aria-hidden="true">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+          </div>
         </div>
       </aside>
     </main>
 
     <footer class="scrubber-bar" aria-label="時間軸播放器">
-      <button id="play-btn" class="btn-play" type="button">
-        <span id="play-icon">▶</span>
-        <span id="play-label">播放今日時間軸</span>
-      </button>
+      <div class="scrubber-actions">
+        <button id="play-btn" class="btn-play" type="button">
+          <span id="play-icon" aria-hidden="true">▶</span>
+          <span id="play-label">播放時間軸</span>
+        </button>
 
-      <button id="all-hours-btn" class="btn-chip active" type="button">全時段</button>
+        <button id="speed-btn" class="btn-chip" type="button" title="切換播放速度">1x</button>
+
+        <button id="all-hours-btn" class="btn-chip active" type="button">全時段</button>
+      </div>
 
       <div class="slider-wrap">
-        <input
-          id="hour-slider"
-          type="range"
-          min="0"
-          max="23"
-          value="23"
-          step="1"
-          aria-label="選擇時間（小時）"
-        />
-        <div class="slider-ticks" aria-hidden="true">
+        <div class="sparkline" id="timeline-sparkline" aria-hidden="true"></div>
+        <div class="range-track-wrap">
+          <div class="range-progress" id="range-progress"></div>
+          <input
+            id="time-slider"
+            type="range"
+            min="0"
+            max="23"
+            value="23"
+            step="1"
+            aria-label="選擇時間軸截止點"
+          />
+        </div>
+        <div class="slider-ticks" id="slider-ticks" aria-hidden="true">
           <span>00:00</span>
           <span>06:00</span>
           <span>12:00</span>
@@ -129,6 +208,11 @@
   <script
     src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
     integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+  ></script>
+  <script
+    src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"
+    integrity="sha256-Hk4dIpcqOSb0hZjgyvFOP+cEmDXUKKNE/tT542ZbNQg="
     crossorigin=""
   ></script>
   <script src="app.js"></script>

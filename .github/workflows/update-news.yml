@@ -6,12 +6,17 @@ on:
     - cron: "0 0,4,9,13 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: update-news-data
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -21,17 +26,29 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Run Taiwan news scraper
+      - name: Run Taiwan news pipeline
         run: python3 scraper.py
 
-      - name: Commit and push updated news.json
+      - name: Commit and push updated data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json
+          git add data/news.json data/archive
           if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore: update Taiwan news data ($(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M') TPE)"
-            git push
+            echo "No material changes to commit."
+            exit 0
           fi
+
+          git commit -m "chore(data): update Taiwan news ($(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M') TPE)"
+
+          # 若同時有其他 push，自動 rebase 重試最多 3 次
+          for attempt in 1 2 3; do
+            if git push; then
+              exit 0
+            fi
+            echo "Push conflict on attempt ${attempt}, rebasing..."
+            git pull --rebase --autostash
+            sleep 2
+          done
+          echo "::error::Failed to push updated news data after 3 attempts."
+          exit 1
