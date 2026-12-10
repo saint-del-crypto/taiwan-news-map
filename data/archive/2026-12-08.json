@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "count": 139,
+ "count": 140,
  "events": [
   {
    "id": "d701337abe18",
@@ -40,6 +40,27 @@
    "date": "2026-12-08",
    "time": "23:34",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "d23a9d2fdfe3",
+   "title": "美國麻疹疫情重創公衛 專家敲定死亡統一認定標準",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1jNk1NYzI5YVhzcEhEQlpOQkk0OEI5TU82SU1XUGdENDJFajRfRWRzNWxwYjVIQWZzUDVQeWhGeVZQWVhMVXYxaEQ5ZEdOdUcyaUk5cGYycVJ4RDNxVHlLUQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "民視新聞網",
+   "sources": [],
+   "category": "社會",
+   "published_at": "2026-12-08T23:00:25+08:00",
+   "date": "2026-12-08",
+   "time": "23:00",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
