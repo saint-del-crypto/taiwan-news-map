@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "count": 2,
+ "count": 1,
  "events": [
   {
    "id": "cc12baa0e282",
@@ -14,27 +14,6 @@
    "published_at": "2026-12-06T10:28:19+08:00",
    "date": "2026-12-06",
    "time": "10:28",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "c4873601d568",
-   "title": "密碼安全受威脅 Anthropic、OpenAI加速升級防護",
-   "summary": "人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。",
-   "link": "https://www.cna.com.tw/news/ait/202612060006.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-06T04:19:31+08:00",
-   "date": "2026-12-06",
-   "time": "04:19",
    "rank": 0,
    "region": "全國",
    "county": "全國",
