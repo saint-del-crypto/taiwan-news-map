@@ -1,6 +1,6 @@
 {
  "date": "2026-12-06",
- "count": 3,
+ "count": 2,
  "events": [
   {
    "id": "cc12baa0e282",
@@ -15,27 +15,6 @@
    "date": "2026-12-06",
    "time": "10:28",
    "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "79bfb3a83c0d",
-   "title": "MLB／伊藤大海不在意小熊只簽1年 毫無退路適合自己的個性",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9IeDNJYTFVUFF0NkxWeFc1QzIwenVlNUNHRTBWS1VvbVVGSlMzdmhJN0ctSUdoUzk4RWZ3VEIxLXl2b0FmQ2dvcEdIaHdvbTJ50gFWQVVfeXFMUHBUWUhXUlMyeFBuTUtUbzBDUXdxMDBHY18yTUxvWC1KcFR1dnpjai1VUms4cUlUeEEzMEpIZmRPbUJrdDhmMU1XeXFMcXZJVDQxb2otbkE?oc=5",
-   "link_type": "google_redirect",
-   "source": "UDN",
-   "sources": [],
-   "category": "運動",
-   "published_at": "2026-12-06T09:50:26+08:00",
-   "date": "2026-12-06",
-   "time": "09:50",
-   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,

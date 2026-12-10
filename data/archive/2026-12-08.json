@@ -1,6 +1,6 @@
 {
  "date": "2026-12-08",
- "count": 140,
+ "count": 142,
  "events": [
   {
    "id": "d701337abe18",
@@ -198,6 +198,27 @@
    "county": "全國",
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "020bb22be084",
+   "title": "賈永婕曝光台北101跨年片！蔡康永感性獻聲：忙著追一個還沒實現的夢",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxPcjFSM0F4RzFVbWhyUFRmcFZ3T0tPcW14LTBSWEhiSzZ6WTZickdFR3gxaEY2WnBUeHdTSG5YOWY1SlVLRjRjMkNFSU1WR3V6RFJnZlZKOHBOQXFYNElvVXg1YTRTNEh4Mk9tSl9sUF9fN3VjSXRjbl9DTDhIZkJGM1g5TU1oWTZXaHhlQTAyMWUySGlRMEpGb0dhcHdoRE12QjU5X2NHX0JDVG00QlMyZTY0bXdIUXpzNjI0dThQckpFMWVEMC04SkhLc201RFY3MXNWSkZhWl9pZ3RwTFp4MjM1X08xOHJrQVpxcFVOTVdJTE9NMTRvb2NPZ3ZTNnpyR2RsU0U2R3c3TmJ3LWFqUFo5SVZCVTVKdW9lUURreTJtR2JaTnIyMTNOcTdZbHI5SnFWSWtxUlBLSVE5SVlvSXVVOXV2bEZSZlZqYU5vbXhBZ2k1T3dMTElVTlNkTWE0c09mYV9tYm1id0s1WUlxQU1oMHJSdkpCdXFEVWQzTjVpOWd4LWZrcjdPTjlKRTNkOEppM2RSbGR0STFLNTRB?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-08T22:22:00+08:00",
+   "date": "2026-12-08",
+   "time": "22:22",
+   "rank": 3,
+   "region": "台北市信義區",
+   "county": "台北市",
+   "matched_keyword": "台北101",
+   "lat": 25.0305,
+   "lng": 121.571,
+   "geo_precision": "district",
+   "geo_basis": "title"
   },
   {
    "id": "e639bc62b2bd",
@@ -2166,6 +2187,27 @@
    "lng": 121.7378,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "a6ba128ebcd9",
+   "title": "MLB／美媒評選10大爛合約 洛磯布萊恩第1、道奇塔克也入榜",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPY2dKeHpnU3hPZFBNeXZfRmZWdF85Y0V2akVzWjdOY01Vb1BSOFRhTjRTUkd4elYyaU9pN01kSEtlWG4tdVFXcEdGYXYwRjFLcjZTVU16MEhucDI5ZkFhUlNaN0tuVVlwQW5kU0tLd2puV2IzcVlxY2hJdG1zdW9aWko0Q0tmbHM2Ukh3OTV5NWd2TlZnWDR1blFhZGR6VXZqdmU0aGpzVHROWUxMcEVjZ1c4X2pFTGlXQzV2ZjU1alZtZ2tubDNiSlhRUGhiWjVFOHdWVllteFdaT3JOMUdMUkZyVFAzUGNQRXNVbnEyTUtKXzdnMlNhbk8xM201aG9Yd1Z5VlNoSUdNRUxiYmdOaGJOX29idGpDZ3EzZWsyV0dlamprLXZFeU5nZzdSTmxRcWwzd0xSMm9rZEI4N0NpbGVERlVxaUxtaUZ5eXlMbUZfMUpKOG5WckdnaUoyUjdZZEJUaQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo運動",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-08T16:04:30+08:00",
+   "date": "2026-12-08",
+   "time": "16:04",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "6bab334273b3",
