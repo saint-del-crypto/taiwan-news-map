@@ -7554,7 +7554,9 @@
    "link": "https://www.ettoday.net/news/20261209/3285976.htm",
    "link_type": "direct",
    "source": "ETtoday",
-   "sources": [],
+   "sources": [
+    "三立新聞"
+   ],
    "category": "政治",
    "published_at": "2026-12-09T14:30:00+08:00",
    "date": "2026-12-09",
