@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "count": 3,
+ "count": 2,
  "events": [
   {
    "id": "a8c492424319",
@@ -35,27 +35,6 @@
    "published_at": "2026-12-07T17:27:14+08:00",
    "date": "2026-12-07",
    "time": "17:27",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "196e3f0d0c0c",
-   "title": "NASA將公布羅曼太空望遠鏡首批影像 揭探索宇宙全新視野",
-   "summary": "美國國家航空暨太空總署（NASA）今天稍晚將公布羅曼太空望遠鏡拍攝的首批影像，為人類探索宇宙開啟全新廣角視野。",
-   "link": "https://www.cna.com.tw/news/ait/202612070190.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-07T17:01:44+08:00",
-   "date": "2026-12-07",
-   "time": "17:01",
    "rank": 0,
    "region": "全國",
    "county": "全國",
