@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "count": 691,
+ "count": 696,
  "events": [
   {
    "id": "42f39a4055c5",
@@ -22,6 +22,27 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "91ae70b1ab1e",
+   "title": "雲林縣長驗票173票差距會翻盤？選委會最新進度曝光！張嘉郡發現「上百張支持者票都無效」",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tWWVIcGtBS2pTUXlMNnFCVTJqZTdkbnFhY2IzX3MxOE5QNlh6SERHTXN1SkpnNlpkZWgzWWNVSzNGUkhnM3lJb25jcWlGZGtp?oc=5",
+   "link_type": "google_redirect",
+   "source": "風傳媒",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-10T23:48:00+08:00",
+   "date": "2026-12-10",
+   "time": "23:48",
+   "rank": 3,
+   "region": "雲林縣",
+   "county": "雲林縣",
+   "matched_keyword": "雲林",
+   "lat": 23.7092,
+   "lng": 120.4313,
+   "geo_precision": "city",
+   "geo_basis": "title"
   },
   {
    "id": "12c07291d33b",
@@ -3054,6 +3075,27 @@
    "geo_basis": null
   },
   {
+   "id": "7d6fb5672e05",
+   "title": "普丁年終記者會重申全面佔領頓巴斯警告歐洲勿挑釁俄羅斯- 國際",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MdHFDTzNYWGZONEJENWNKdTJ5VllmVy0teDR0QURnVGNOTXFJZGp6RmZZaVdnR3BhTVJLX1hrM1RjcmZYVmlsQXlpOWZVb0daUTBwTG1TM1pQNVFpR19aMWZnZ21LNzFMY1BPUFdB?oc=5",
+   "link_type": "google_redirect",
+   "source": "中時新聞網",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-10T19:35:20+08:00",
+   "date": "2026-12-10",
+   "time": "19:35",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "2fda0addb101",
    "title": "從砂糖倉庫到AI晶片搖籃 高港打造首座「亞灣先進封測人培基地」",
    "summary": "為推動港區資產活化並配合「亞灣2.0智慧科技創新園區」政策，台灣港務公司高雄港務分公司昨(9)日在高雄市陳其邁市長與港務公司周永暉董事長見證下，與高雄市政府經發局及國立中山大學半導體及重點科技研究學院正式簽署三方合作意向書。",
@@ -3369,6 +3411,27 @@
    "lng": 120.4313,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "e09027ddfe06",
+   "title": "曾文鼎等59球員告贏籃協！法院判賠326萬理由曝光 獲償金額一次看",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sNkgweXIzMUY4NkVoSUV3bTlUVER3VG5jUnJoaHhHa2JZTTRnZjFNNk5Ca0FfZm94NE1qWkI0d2FWSlp2ZVloTXdDZnAtckFH0gFWQVVfeXFMTXlvTEY1TGxSeGlTS0JiNGkyODhRYkN0TkJwZEpRcDNSRVFpUTMzRkNxNzhaSk1xQTZqUUloUF9xQm9zOE43ZEJEck1tWVFLMFBrNnV2LWc?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "社會",
+   "published_at": "2026-12-10T19:11:05+08:00",
+   "date": "2026-12-10",
+   "time": "19:11",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "6ba6571ccd7f",
@@ -5412,6 +5475,27 @@
    "geo_basis": null
   },
   {
+   "id": "ad50f163723a",
+   "title": "孫德榮重話轟巴鈺！痛批胡說八道、教壞孩子 狠酸：這兩天妳最紅",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9EMXpMcWZsWXF6YjROVHdPT1g4cERtODZCQXR2blpvVHJCVmN1TEF2T2c3VWNyU2VMRDhzWjlfTlRQN191WktQeE5VRUfSAVJBVV95cUxNWThqTlREMVdlOTF0WDh5Z1NHU1N0TXhPdVdaR2Q5dkd2NUFjUk1BcFo4c0JLUFJPbE5RUEExOEQzdnBIOTBqX04wSDNpSzBzUVVn?oc=5",
+   "link_type": "google_redirect",
+   "source": "NOWnews今日新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-10T17:37:48+08:00",
+   "date": "2026-12-10",
+   "time": "17:37",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "4b7fb8318789",
    "title": "漢來日月行館開幕兩週年 許淑華肯定高端旅宿帶動國際觀光",
    "summary": "日月潭五星級飯店漢來日月行館今年歡慶開幕兩週年，南投縣長許淑華今天前往祝賀，肯定漢來集團進駐期間為在地觀光注入新的服務與經營經驗，並於館內設置「文化走廊」，讓旅客在住宿及走訪周邊景點時，也能進一步認識地方歷史與文化。",
@@ -6733,6 +6817,27 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "b270c47e8caf",
+   "title": "內幕／傳王義川參戰台南立委補選 政論大讚親賴議員嗅端倪",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE80UDQ5NVRvNmt2QjJoSXQteDNrVUcxZlo0Z2lidnFOLXhlOV96S0FvSmRiUXpIQ053TlpSWDJGM08wVENpV01LUmNVZE3SAVJBVV95cUxNLWtxTTk2aE9ZS1g1TEFBRlV5bXJVTko0TldBLVp3V3MwSEtwSVdHRTZhSTQ0SmV1V1dmWU9RNk56d0hNdzk4cVMxbjh4SXNKbzB3?oc=5",
+   "link_type": "google_redirect",
+   "source": "NOWnews今日新聞",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2026-12-10T16:28:43+08:00",
+   "date": "2026-12-10",
+   "time": "16:28",
+   "rank": 3,
+   "region": "台南市",
+   "county": "台南市",
+   "matched_keyword": "台南",
+   "lat": 22.9997,
+   "lng": 120.227,
+   "geo_precision": "city",
+   "geo_basis": "title"
   },
   {
    "id": "1b9b0e2ce71c",
