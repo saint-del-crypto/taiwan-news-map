@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "count": 688,
+ "count": 689,
  "events": [
   {
    "id": "cd2f01206ca7",
@@ -56,6 +56,27 @@
    "published_at": "2026-12-11T23:04:36+08:00",
    "date": "2026-12-11",
    "time": "23:04",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "5cbcb6323efc",
+   "title": "日本拼了！高市早苗大增國防支出 2032年前拚占GDP3%",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV0s1MWxQQjBEMjVZS2R4bFlFYzZVTkRDQzlvQmpoRlpRQ29fWFpfRWc3cG9tcm5rR3o2anpkSTVRcWRCb2Q3dXA4VTdrQjMxTnZBU0RhTVZxWGQ5Qms1T0Y4WUpfSVY0U2JHVW4zZWpJZ1JadnpDMlZXelpsT0dwN1Z1M3Q1UXp4bnc?oc=5",
+   "link_type": "google_redirect",
+   "source": "壹蘋新聞網",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2026-12-11T22:50:00+08:00",
+   "date": "2026-12-11",
+   "time": "22:50",
    "rank": 3,
    "region": "全國",
    "county": "全國",
@@ -5494,9 +5515,7 @@
    "link": "https://www.cna.com.tw/news/asoc/202612110181.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "公視"
-   ],
+   "sources": [],
    "category": "社會",
    "published_at": "2026-12-11T16:59:28+08:00",
    "date": "2026-12-11",
