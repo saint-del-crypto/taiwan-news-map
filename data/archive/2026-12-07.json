@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "count": 2,
+ "count": 1,
  "events": [
   {
    "id": "a8c492424319",
@@ -14,27 +14,6 @@
    "published_at": "2026-12-07T18:29:37+08:00",
    "date": "2026-12-07",
    "time": "18:29",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "a81ff2c244a2",
-   "title": "泰國力拚太空自主 研議太空港發展、盼與台灣探索合作【專訪】",
-   "summary": "泰國積極發展太空產業，希望逐步建立自主衛星設計、製造及操作能力，並評估興建太空港的可行性。泰國太空局發言人納塔瓦接受中央社專訪表示，泰國未來必須建立自己的太空技術能力，也希望與台灣探索更多合作機會。",
-   "link": "https://www.cna.com.tw/news/ait/202612070203.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-07T17:27:14+08:00",
-   "date": "2026-12-07",
-   "time": "17:27",
    "rank": 0,
    "region": "全國",
    "county": "全國",
