@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "count": 685,
+ "count": 688,
  "events": [
   {
    "id": "cd2f01206ca7",
@@ -3833,7 +3833,9 @@
    "link": "https://www.cna.com.tw/news/afe/202612110229.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [],
+   "sources": [
+    "中央社 CNA"
+   ],
    "category": "地方",
    "published_at": "2026-12-11T18:15:13+08:00",
    "date": "2026-12-11",
@@ -5150,6 +5152,27 @@
    "geo_basis": "summary"
   },
   {
+   "id": "7e71574bcafe",
+   "title": "日本爆紅獼猴寶寶Panchi病逝抱著紅毛猩猩玩偶成絕響| 國際",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jMDhIcFlPX0lEQndtNUlEd2RNRW5MOUVmdmNvZ2c4N1FpWHdlT0NEVmUweTNpS2tJTjJXc2RCUDRjMUk1b1hHc2NnMng0SjE2ZWp2OUxFeUFDUE02NjFv?oc=5",
+   "link_type": "google_redirect",
+   "source": "中央社 CNA",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-11T17:14:00+08:00",
+   "date": "2026-12-11",
+   "time": "17:14",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "9446401c33ec",
    "title": "日職》亞冠賽5轟震撼台韓 軟銀強打正木智也晉升「億元男」！",
    "summary": "",
@@ -6213,6 +6236,27 @@
    "published_at": "2026-12-11T16:23:00+08:00",
    "date": "2026-12-11",
    "time": "16:23",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "caec35cbb983",
+   "title": "NBA運彩分析》12/12 NBA盃冠軍賽雙強正面對決 馬刺、塞爾提克誰能奪得桂冠榮耀？",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxNV2NBS1YtYXVFR2J0dDVlR3JEOVRyR1FNSmlRd2tmLXlRQkFvRU1XVldibUs5VWpLeF9pYTl1TTdqb0k1cm9IR19MdTh1a0VmaXRwNjFmTnZ1TzQ4VWMyME96T09sRmd6aTFnS2NCaUxpVlVlSkRuVURfTXVmMjFfekVxdndUR2VuUzRBZDNaRmJTYnowTjJYaXpfWXJjLWo3MHNSanFwRFJ1N0l0cGhMN3NlNXB2UFowc3J3X3Q4SUhsTGd3STh2YVNKWHFKQUxyc1NxS1RjZVNtSmMyai1zUW80bUJqMFRtejNNMjhhTFEtNjBIVTdLQXI1YkFDUHNPUzFHakl3eWJFcTU5eEFOQTJmbFZJSjlmdEFaMERoQVYtNjVYS1o3Uk1OWDhjYVBRWTFpeEV6Q3l5ektHZGxGX1VsNDQ0Qnl0eUI4WllrUzFROENVOFlGeGtfRFBOTHVnT1ZxdWFxMFBoVTNmREsyUVp4YmJjSWY5UUF4U0syVjhyWnVxeVJ3MmVPQnBUbDc1Si1uRXlrZllPaVUyRWtNQ3F0dWwyelM4MHFYd0RRMVhiNmpSRHZfMEdxUkFBOHVXWVdreTA1RllOQ0RVbDhaZjdvdDgyVFZ1V01IQjB5Z2w?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo運動",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-11T16:17:28+08:00",
+   "date": "2026-12-11",
+   "time": "16:17",
    "rank": 3,
    "region": "全國",
    "county": "全國",
@@ -9100,6 +9144,27 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "eccc5fcd55db",
+   "title": "貸不滿、賣不掉、養不起！ 台中預售屋解約潮升溫 單季409件創新高",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOWDFDYmFSazlORDdiR21oalE1Y3J0ZV9waFRzUDByWWxfNzczY0w3NlJaTlJWdWFRbWh2ZnIwaGZmZlRCanRmZkNWVXE3dmtwTDRWTmk4WVhETkpFWlNWbXdMZC1MQWo5NWh3aXJLRG9FNHI5UEhrVndFM21FLWtKRlIzU1JULXhZZlJuU09TcWZQN0lRWk9nYl9UN1FGV0ZTbFFPektsbVpUZklDVHMteTRKQnlEQzZXWWF5bGJKR1RUeU02UmNpRzBFcnA0Um9hT0s2M1E2MV9QbU9lMWVMRVZlVmphMFNSXy0tSTJfVWdVSHo1STB1X3hCNmNqUkpyQjNUT19XVXRqaWNSSWlfY0RRZWlaM0NxQjROOWVsb2NMNEQxb1Vib1NHTHVjbzQxd2tkandEUFhmdUVwSHFyeTkyZlhiU1QzTEpITExIZF9OZHItNzJmUkJGNTV6NGJENmhnUV8wbFB3RnlRWDh1RUs5NTM2Q1JaZUZ3dUNVRTdOaDlvdEJTS2JiUGNWLV9T?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo股市",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-11T12:49:01+08:00",
+   "date": "2026-12-11",
+   "time": "12:49",
+   "rank": 3,
+   "region": "台中市",
+   "county": "台中市",
+   "matched_keyword": "台中",
+   "lat": 24.1477,
+   "lng": 120.6736,
+   "geo_precision": "city",
+   "geo_basis": "title"
   },
   {
    "id": "507fe3bffc7d",
