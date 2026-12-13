@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "count": 5,
+ "count": 4,
  "events": [
   {
    "id": "2e9118b33e0a",
@@ -77,27 +77,6 @@
    "published_at": "2026-12-09T08:47:30+08:00",
    "date": "2026-12-09",
    "time": "08:47",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "295f9ba1827f",
-   "title": "美國國安局稱與AI業者合作 防範外國間諜",
-   "summary": "美國國家安全局（NSA）今天表示，該局與人工智慧（AI）公司合作，協助防範「正積極鎖定」這些公司技術與人員的外國間諜。",
-   "link": "https://www.cna.com.tw/news/aopl/202612090009.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-09T04:59:51+08:00",
-   "date": "2026-12-09",
-   "time": "04:59",
    "rank": 0,
    "region": "全國",
    "county": "全國",
