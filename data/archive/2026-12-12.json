@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "count": 564,
+ "count": 566,
  "events": [
   {
    "id": "a7512af54403",
@@ -675,6 +675,27 @@
    "lng": 120.3014,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "14f6fcbd7c22",
+   "title": "何欣純小內閣人事浮現 中職副秘書長蔡克斯可望掌運動局",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBselRUVkI3WXpDc1drZmI5NmtrY3ZzdHA5RVpUREhiM0V1VGI5UjhPVmRnakw1SDdHaGdBMXN0eDQ0bnJJdjg0ZGNhM2FNa1A5WWkw0gFYQVVfeXFMTVJ3NEVMdDY1QlliajNWemJhdXQxRjZtTmxTRjgyWTU4Z2R5T2hwNVFzXzdDaDIyNWM2UndaSW5ITkJ2dDBWQjdQYm4yUE85dUI2bDNRZlIwYQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-12T21:01:48+08:00",
+   "date": "2026-12-12",
+   "time": "21:01",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "697dd3c7b9fb",
@@ -5073,6 +5094,27 @@
    "geo_basis": null
   },
   {
+   "id": "b2ba853893c2",
+   "title": "追台版《我們的藍調時光》20處取景地曝光！鍾欣凌重溫青春、安心亞吉貝約會周渝民帶張鈞甯海邊罵髒話",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE13WU9kQVNhQjJVYVZrVDdvSUVjV2R3S1dNbHA2TFVLWk5nalo0Z2RkeC1JYThYdXhYTTVFdTZpcXN2MzUyRTVXdHNGaFFxYW9xX0VhWVloajV6QjFK?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-12T15:27:03+08:00",
+   "date": "2026-12-12",
+   "time": "15:27",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "c4a4c263202c",
    "title": "台南「逸點亦旅假村」明年1月試營運 看全台首間水下美術館",
    "summary": "台南最新地標級度假村「逸點亦旅」宣布將於明年1月15日起開始試營運，並從即日起開放訂房。度假村坐落於安南區四草大道旁，以「台江內海」為靈感、結合濕地生態、漁村文化與藝術展演，不僅能讓旅客入住Villa、在無邊際泳池欣賞夕陽，還有一座水下美術館，成為台南藝文重要基地。",
@@ -5268,9 +5310,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612120103.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "中央社 CNA"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-12T15:17:38+08:00",
    "date": "2026-12-12",
