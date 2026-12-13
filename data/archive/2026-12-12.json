@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "count": 565,
+ "count": 564,
  "events": [
   {
    "id": "a7512af54403",
@@ -789,6 +789,7 @@
    "link_type": "direct",
    "source": "自由時報",
    "sources": [
+    "Yahoo運動",
     "自由體育"
    ],
    "category": "運動",
@@ -803,27 +804,6 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
-  },
-  {
-   "id": "be60d2df1924",
-   "title": "Stray Kids演唱會入場時間？12/12大巨蛋開唱，禁帶物品、周邊販售與交通整理",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lQ2NTVktKakc3bERWS3dQSXVmcTZXT2VSMFkxdENqc0tPUHpRejEzZmZwVTdleE1pUFBGUC1qbjZnWFpBMTN6V25LRVJzN2F3UzlWS2lDbWZoZ3dvZEJQdjNHTzNmeDA?oc=5",
-   "link_type": "google_redirect",
-   "source": "Marie Claire 美麗佳人",
-   "sources": [],
-   "category": "生活",
-   "published_at": "2026-12-12T20:49:28+08:00",
-   "date": "2026-12-12",
-   "time": "20:49",
-   "rank": 3,
-   "region": "台北市大巨蛋",
-   "county": "台北市",
-   "matched_keyword": "大巨蛋",
-   "lat": 25.0442,
-   "lng": 121.5605,
-   "geo_precision": "district",
-   "geo_basis": "title"
   },
   {
    "id": "c51ee48e95f2",
@@ -4405,7 +4385,6 @@
    "link_type": "direct",
    "source": "中央社",
    "sources": [
-    "中央社 CNA",
     "公視"
    ],
    "category": "地方",
@@ -5289,7 +5268,9 @@
    "link": "https://www.cna.com.tw/news/aipl/202612120103.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [],
+   "sources": [
+    "中央社 CNA"
+   ],
    "category": "政治",
    "published_at": "2026-12-12T15:17:38+08:00",
    "date": "2026-12-12",
