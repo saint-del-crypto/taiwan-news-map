@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "count": 689,
+ "count": 690,
  "events": [
   {
    "id": "cd2f01206ca7",
@@ -9009,6 +9009,27 @@
    "date": "2026-12-11",
    "time": "12:53",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "4cc1b4a7783d",
+   "title": "00919抱100張今年爽領41萬！大戶人數曝光 網揭「高股息ETF陷阱」掀論戰",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOUmFyTFdpR0lZekJDek5OaUJwLUNpckVwSExxRWhFTmFZSldXa3plcUZqU3NtemdkbFNyRmdxMk1rOThZLWpnc1EtOXZfejVwNWxSVW5wSzlobG41RTQ2WGVVT3JPMDEzc3JTaHlqWFpXd01veEViSkJXa3Q3YnY0dE9VYV9mTTBsLU5VRG9qdVNCY21fc18yZXd1RjBzcFBKdDN5V0pVNzBPbExpR1hrRmRnQ01NQWU0U0lMaVRwaFpTcDVZTnFVbFRTZXVTd0JuQWxpMG4yRVRibkktbVJlUHBwQUx3czVrdDQ3VlltVzB1TTJ3MXg1Q2pMdVdFVm1RYUJ4SGctVHB3dVo1TTdVb3NRUWo5cWpqSzBoV0hfRVNpVmx6aWUyakZTRGFVUEtGc3dFNW0zYmwzbVU0TWFQV0lsRlp1VGIxUW5WN2NxZFgxLTF4bHBETjczMVM1bUJicU5BOUFoZXNka1plYlVoYUxkcDk0TS1XTjIxRVVINTZIZ1ZxOVE?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo股市",
+   "sources": [],
+   "category": "財經",
+   "published_at": "2026-12-11T12:52:57+08:00",
+   "date": "2026-12-11",
+   "time": "12:52",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
