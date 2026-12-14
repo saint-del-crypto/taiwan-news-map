@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "count": 512,
+ "count": 513,
  "events": [
   {
    "id": "68ababe547e5",
@@ -1798,7 +1798,9 @@
    "link": "https://www.cna.com.tw/news/aipl/202612130151.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [],
+   "sources": [
+    "中央社 CNA"
+   ],
    "category": "政治",
    "published_at": "2026-12-13T20:12:47+08:00",
    "date": "2026-12-13",
@@ -8128,6 +8130,27 @@
    "sources": [],
    "category": "焦點",
    "published_at": "2026-12-13T10:24:22+08:00",
+   "date": "2026-12-13",
+   "time": "10:24",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "5e7573b770a0",
+   "title": "俄製飛彈落入波蘭、12艘貨輪遇襲釀34死！歐洲陷俄羅斯影子戰爭",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lcFF2dXdhLVUxYjZzb1kxUjNRM2V2N3lueGN1QXF3NEZ1VURGRkZMX1BIRkJfUGFYN3VxMkpfcTNndGV4em9XRVU5UHFudG1YTFJpeTdqdHRDVl9TUXBOS9IBZkFVX3lxTE9jMmVvanZadS0tdGZNSExGQVNWRmlZcEJ4X2lCZUpNUDRZNWZYR2lJZmpoVXc2d0NITEFfaW1Qc3k1ODhGSDg0MmRKdU5PTzdTbUlVTkZMV3ZjR2pKYzZ2dHJzRWxOUQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由軍武頻道",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-13T10:24:00+08:00",
    "date": "2026-12-13",
    "time": "10:24",
    "rank": 3,
