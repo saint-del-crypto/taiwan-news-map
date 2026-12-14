@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "count": 511,
+ "count": 512,
  "events": [
   {
    "id": "68ababe547e5",
@@ -2308,6 +2308,27 @@
    "date": "2026-12-13",
    "time": "19:09",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "2fb5a34bf350",
+   "title": "阿Ken爆合體節目沒下文 當面虧納豆當爸後「身價不同」",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1ZThzcnRGYXJUYXI4amxtQ3Q3TGJKSDhFSFVyMUxMcXNkRWgxYXZsZzlza1MxS3BrUUtfdUhlVjJfWjhiQmtSdEhadzFaQkNzZU5iRU43anVFOXRj0gFiQVVfeXFMTzVTLVV6bU1RVVZqTXRCaDlEMzhwTXNYbWFKV3IyT3k5V0lNRFNnelRvdk9wSnZmZk55cnRiSk04ZVZibmxlZWgwRVViTWRCXzB4TGJaNThfLWdoNEZmMVhuaXc?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由娛樂",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-13T19:06:31+08:00",
+   "date": "2026-12-13",
+   "time": "19:06",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
@@ -8098,8 +8119,8 @@
    "geo_basis": "title"
   },
   {
-   "id": "e469c4d727e9",
-   "title": "河正宇今娶小11歲車貞媛！意外揭祕密交往10年 金南佶、朱智勛當司儀",
+   "id": "40e79f490ed0",
+   "title": "河正宇今娶小11歲車貞媛！意外揭祕密交往10年 絕美婚紗照曝光",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PYk9YaV94em13LWxVR2JIQW4xeHZUY1RNTTF2dExnUjZmSnBLN1JKaWliRFZNTnRXSGFOLS1yRjlXOFVOUVZQTGdfbnJvV19QZDl6aWcwYUxCZ9IBX0FVX3lxTE13ek5zZmttWDhHVFc5Y3R6VTc0ZE1VVk9ERWtiZlZPN2k0VWdnREJXSnpzMldIeEd1SklyT3N4ejhIYm5BZUhuX1JiSGEzRnZOcG1BaElXRExmYlRWb2xZ?oc=5",
    "link_type": "google_redirect",
