@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "count": 513,
+ "count": 514,
  "events": [
   {
    "id": "68ababe547e5",
@@ -5028,6 +5028,27 @@
    "lng": 121.286,
    "geo_precision": "district",
    "geo_basis": "title"
+  },
+  {
+   "id": "f43c7d5f58ca",
+   "title": "雙城先遣團來了！台辦主任金梅被封殺由她帶隊 被問「可惜嗎」反應曝",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Sazl2SGpNYWc4bVUxZk5fNGMtRGswTXdJb1Blb2Y3azNNMVNpc2cwYVNIQllhU1pkRUdxQ2pmalhSQmM0elRVeXgwNm5lRTlxb3I40gFYQVVfeXFMTkpuVHBYTG5hMFRoSk12Szl6bnhfUUtJanM3aW9XanhiUDhiUGZWUjhLdXQxVF9nVjdBakZWRVVfaVVVLTVoYVpqZk1YTlhRcWNncEx6Ry1zaQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-13T15:00:36+08:00",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "83bbeb4e07f4",

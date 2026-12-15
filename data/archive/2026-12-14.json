@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "count": 681,
+ "count": 683,
  "events": [
   {
    "id": "dd0f82d42631",
@@ -10683,6 +10683,27 @@
    "geo_basis": "summary"
   },
   {
+   "id": "e327ae21f388",
+   "title": "圖解》2027年教召制度大改！不是退伍滿8年就不用去，召集資格、津貼、 免召條件一次看",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOSlpQVzVYbWg1cGZiTDF6SlZxYkpxNG5nZ2NhbzhoRnl6ckRXdWJrUk00dHBCa3ZDcXVsM0U3WEUxMGhxNDR6RmprcllwazhI?oc=5",
+   "link_type": "google_redirect",
+   "source": "風傳媒",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-14T11:27:00+08:00",
+   "date": "2026-12-14",
+   "time": "11:27",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "7993e30fe50b",
    "title": "華信航空高雄-花蓮航線 116年2/11起停航",
    "summary": "花蓮航線載客率低，華信航空宣布，116年2月11日起終止「高雄－花蓮」雙向定期客運航線，最後營運日為116年2月10日。",
@@ -11684,6 +11705,27 @@
    "date": "2026-12-14",
    "time": "09:12",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "e10cf5b1ff39",
+   "title": "李光洙爆料邊佑錫婚禮上哭了：我還把餐巾借他！本尊急喊冤：其實真相是......",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFZFI3LXctQ2hqU3ZYd1hTRHJ2cFdfZUNDNU95bWp5NDg1ZzdMZTlkLWJsOTBYRjZ5cmg0a0JRUWQwLUZ1TnotN2E4d0FfVnNHMDhiRDQ4M0vSAVdBVV95cUxOX241Rm5Gd2wwbm1SdFJlUDJtaHNvWDJCdVR3MGxfYWZuOTNiN1lzRnBQaWVQd0ZnaXRRZUlreWNSQllZZjhqVjN3S0xtQmdBQ25TaFBienM?oc=5",
+   "link_type": "google_redirect",
+   "source": "KSD 韓星網",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-14T09:12:00+08:00",
+   "date": "2026-12-14",
+   "time": "09:12",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
