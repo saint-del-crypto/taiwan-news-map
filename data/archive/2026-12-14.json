@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "count": 685,
+ "count": 686,
  "events": [
   {
    "id": "dd0f82d42631",
@@ -2080,6 +2080,27 @@
    "lng": 121.4628,
    "geo_precision": "city",
    "geo_basis": "summary"
+  },
+  {
+   "id": "cdaf3c82bccc",
+   "title": "新北富邦U18》前U15國手林亞倫猛飆三振秀！新北藍險勝澳洲代表",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtUnNTcDhpcVRLZHJUOEpOVDdEWFdzOHFLY2Y0THZXcDcxQ3VBOHpwRGV4cHpGVGZRYXVWZ2NGdjczTHQwY2VwWkswbnJNd0VFMFNqTWg0T1g5MnlfUEJGZNIBZkFVX3lxTFBmenRXRDlaNFVyZXdXZUlxZDZNSnNpelBBV0duc1NyRXROYldxS0hhU2d0ZG5RTndQZWVhT1QzNDMwbFowNnhXZExRLWdER2dYZkJFLWZLdFRrdHJ6c3hxN2FzbzhmQQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由體育",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-14T20:28:00+08:00",
+   "date": "2026-12-14",
+   "time": "20:28",
+   "rank": 3,
+   "region": "新北市",
+   "county": "新北市",
+   "matched_keyword": "新北",
+   "lat": 25.0169,
+   "lng": 121.4628,
+   "geo_precision": "city",
+   "geo_basis": "title"
   },
   {
    "id": "cc6db02dedd5",
@@ -5072,7 +5093,9 @@
    "link": "https://www.cna.com.tw/news/aipl/202612140212.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [],
+   "sources": [
+    "中央社 CNA"
+   ],
    "category": "政治",
    "published_at": "2026-12-14T17:46:22+08:00",
    "date": "2026-12-14",
