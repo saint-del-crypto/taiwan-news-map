@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "count": 568,
+ "count": 569,
  "events": [
   {
    "id": "a7512af54403",
@@ -9247,6 +9247,27 @@
    "date": "2026-12-12",
    "time": "09:27",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "9eb342467227",
+   "title": "《藍調》演活單親爸爆紅！郭泓志大聯盟狂賺1.7億 「超狂終身俸」曝真實身價",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EYy1LZE5salhZQ0lPTXZpWFJoNUF6WmNXWFlzemNON1IyV1pMRk0zTDdGalFFTEVZblNmRW41TERLMi1Udng0OFlrd3I3UDlCa21PNG5ZdHNzVk510gFiQVVfeXFMTTFEbHhvTFNESlpnUGNlY0oweHZIUEVhZ2dFZXRYS2F1eGdFLTNLUjZhaUNaSE40allGVHpoc2hQSHBzZll5cG9kRkF1OE5FQ0lYanUwcno5NlNuZFNvaEtITWc?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由娛樂",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-12T09:27:32+08:00",
+   "date": "2026-12-12",
+   "time": "09:27",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,

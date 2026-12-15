@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "count": 683,
+ "count": 685,
  "events": [
   {
    "id": "dd0f82d42631",
@@ -5509,6 +5509,27 @@
    "geo_basis": "title"
   },
   {
+   "id": "38ef8c730be9",
+   "title": "羽球》中斷57連勝、整季僅2敗都栽在王祉怡 安洗瑩嘆：輸球方式都相同",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YWmdpdjNHVnNYc1pPUUV2UDhVTFc1cFJvT0haS2NsOHV0R29zQzhxSXV2VGthMHctRW4xVFNqa1czQzZtRDRMbFBkYWYxMHdQWGtIaTAwZFYycFNTekR4d9IBZkFVX3lxTE5lMVk2ai1lWkxJUE0wTWRzM0VGdTAya1NiaThpdU9hRk5QbHJpR1Vya0NnOUNfb2JWZmRuU19ybUtjZ1VEdlp5a1RJOUttMFNtM2hkV3FQbnhiQjEwNVdPazl3U3Ffdw?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由體育",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-14T17:26:00+08:00",
+   "date": "2026-12-14",
+   "time": "17:26",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "9464e99e3896",
    "title": "家庭雇主外籍看護空窗期擬取消 勞動部1個月內提方案",
    "summary": "外籍看護工勞動權益及雇主聘僱空窗期近期引發熱議，勞動部長洪申翰今天表示，將以家庭雇主照顧需求為核心，1個月內提出具體方案，不排除修法取消家庭雇主1個月照護空窗期。",
@@ -5822,6 +5843,27 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "5adf1279e9a1",
+   "title": "卸任縣長後轉戰雲林立委補選？張麗善表態了 藍綠「這些大咖」都被點名 | 張庭維 | 新聞",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90Qjd1NzMtMnpGa0tVd29EM1FsS1VIUnZHZ0JMZFYwejdEVkhQcFd0STZKS0R0UVNJMnlMd0d1OHhCT3g4SjVDSG50TEpHQQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "風傳媒",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2026-12-14T17:00:00+08:00",
+   "date": "2026-12-14",
+   "time": "17:00",
+   "rank": 3,
+   "region": "雲林縣",
+   "county": "雲林縣",
+   "matched_keyword": "雲林",
+   "lat": 23.7092,
+   "lng": 120.4313,
+   "geo_precision": "city",
+   "geo_basis": "title"
   },
   {
    "id": "7503592512e5",
@@ -6210,9 +6252,9 @@
    "source": "Yahoo新聞",
    "sources": [],
    "category": "焦點",
-   "published_at": "2026-12-14T16:14:48+08:00",
+   "published_at": "2026-12-14T16:18:55+08:00",
    "date": "2026-12-14",
-   "time": "16:14",
+   "time": "16:18",
    "rank": 3,
    "region": "全國",
    "county": "全國",
