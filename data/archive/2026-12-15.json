@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "count": 698,
+ "count": 699,
  "events": [
   {
    "id": "25c6d109e372",
@@ -1376,9 +1376,7 @@
    "link": "https://www.cna.com.tw/news/aopl/202612150319.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "科技",
    "published_at": "2026-12-15T20:58:55+08:00",
    "date": "2026-12-15",
@@ -13390,6 +13388,27 @@
    "published_at": "2026-12-15T08:10:53+08:00",
    "date": "2026-12-15",
    "time": "08:10",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "b2d071190ef0",
+   "title": "NBA》哈登淪「休息室毒瘤」? 傳騎士多名球員不滿 美媒爆：沒人想和他打球",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qYzlmNFJmVE9RdUFSZXh1Q3NrVG8xTVczRXZsRnVxVXRmbTk4aEQ3Y3c1X3RPdGVxelNxWm1SLWJUT19sbnBRVnNSb1cxQmdlbUE3M3FHOUhMSG9hWWw1Q9IBZkFVX3lxTE12djBmN2tSY1d0RmdDUTF6eGhqMzRwa3pLM0NrYzljeUFta195V3NONFl1MUxwVGdqTWkyNk40TUdiMEl4QU1udVB4ckFDT2ZxVW1YSVBqQkF2amthSFdZLVE0MUNmdw?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由體育",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-15T08:09:00+08:00",
+   "date": "2026-12-15",
+   "time": "08:09",
    "rank": 3,
    "region": "全國",
    "county": "全國",
