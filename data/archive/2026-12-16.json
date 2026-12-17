@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "count": 704,
+ "count": 705,
  "events": [
   {
    "id": "75cc2c26f09e",
@@ -141,6 +141,27 @@
    "date": "2026-12-16",
    "time": "22:33",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "0c37ddcb2b21",
+   "title": "詐團藏柬國高級別墅 17中國人遭逮 拐自己人也騙台灣人",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9PYUt4WUZ6Y0RrNm1uWU5EUFUtNWJOQlJiYWNWNVJRNFJmRktya2NMRTc2LWpHaFN1S2FnZUVwZDZVcFlhZ2FNVWtrWXp2enhhNHJvY2phbkpoczF2VmpBOF9R0gFnQVVfeXFMUEUwTGtTYS0wUjNDTkp5QjhGd2ZPaVFSVXNxb3ZBTDhRMl9hNG94UGFMSWI3MnRTb2lCUjJJT01sTy1CNUhPaThIOEpOWnFQcUxBVUJoTU9LcEV0Y3JpdnYxQmtKcHBkNA?oc=5",
+   "link_type": "google_redirect",
+   "source": "世界新聞網",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-16T22:28:08+08:00",
+   "date": "2026-12-16",
+   "time": "22:28",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
