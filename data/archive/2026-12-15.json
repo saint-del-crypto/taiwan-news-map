@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "count": 701,
+ "count": 702,
  "events": [
   {
    "id": "25c6d109e372",
@@ -5336,6 +5336,27 @@
    "date": "2026-12-15",
    "time": "17:03",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "91c71c432915",
+   "title": "晚睡更容易影響性能力？ 研究示警：「夜貓型」男性與後天早洩有關",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1yUWNnbGU1R3BFd3FCTTBxRjBQdnBscVIzN0lPR0p4RWhSRlRyUXFrVXhTay1VVEJadlZuREtRQkE0Mndhekh6MnNIYmdHU2MwblE?oc=5",
+   "link_type": "google_redirect",
+   "source": "蕃新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-15T17:02:33+08:00",
+   "date": "2026-12-15",
+   "time": "17:02",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
