@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "count": 746,
+ "count": 747,
  "events": [
   {
    "id": "049f83d3e3f5",
@@ -7569,8 +7569,8 @@
    "geo_basis": null
   },
   {
-   "id": "e8ab205ec077",
-   "title": "傳陸記憶體晶片現貨價鬆動，部分型號跌回一年前- 新聞",
+   "id": "24f7993d4534",
+   "title": "傳陸記憶體晶片現貨價鬆動，部分型號跌回一年前 - 新聞",
    "summary": "",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX1pnUldHLTMzVDNpbW85T3N4R3FFbERhRkpYODZ0ampQRkxNQzhhMnJiZDMtY2R1VW90bmpGMUROSDVleVZKbDBpVFItWm9MVDdiVllSeWF0dGhnYldZLTdDWHotMjJzekI3Wk5PX2ZZQWp1cTdCS0tiWHJXOG0wN1NXb0xhaTZJXzNHYnZ2cFV3dw?oc=5",
    "link_type": "google_redirect",
@@ -12170,6 +12170,27 @@
    "lng": 120.9675,
    "geo_precision": "city",
    "geo_basis": "dateline"
+  },
+  {
+   "id": "5e2402f4eda7",
+   "title": "甜茶放7年變普洱茶？《沙丘》提摩西夏勒梅「公開與Zendaya試鏡畫面」 雕刻美男最佳賞味期掀回憶殺",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tXy1uNDFmT3RjSUJ1eENfeVV1RFFZYTdraUl3YjNwc2hyWnJzb21neUpWb29tVGtOWTdWRkNiWFhud0xnb0dFSXNkX0J4MUpNWWJhcjNDbnBEd9IBX0FVX3lxTE5mYUNLR2Nzc0NFLWdYT21oWXJ3WlhPeWNkNDRHSGxod2RNRXAwU0ZPZk1wRFY3VVBPWm5tTm94RWdzSThUQ2JUNUdyZGkxczFMZWpMN1ZLVG1CNVdwQnVR?oc=5",
+   "link_type": "google_redirect",
+   "source": "udnSTYLE",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-17T11:10:10+08:00",
+   "date": "2026-12-17",
+   "time": "11:10",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "f2abb0e47a3e",
