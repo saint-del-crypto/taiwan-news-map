@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "count": 705,
+ "count": 706,
  "events": [
   {
    "id": "75cc2c26f09e",
@@ -85,6 +85,27 @@
    "lng": 120.4929,
    "geo_precision": "city",
    "geo_basis": "dateline"
+  },
+  {
+   "id": "867c3517790e",
+   "title": "李博翔聲明才發就被打臉！王欣晨私下對話流出揭「3大謊言」內幕",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pRXVVUW92YWI4VFNzQ1pTRWZRQkJESEE4ZFFoSXMwTDJFUTFES1kwM3RZQWFrcmZiZ21xQ1FXOUowei1yMkM5ak44TDhKTm45QVZ2VGR4Z0xNd9IBX0FVX3lxTE8waVBReHV3c1lhSFpYejRSaFlNTE9iNVVGMHk2aUlCWUQtbWtlZml4TzJTMXpxWmxZYXFhdE9xdlgtNlgycXN5aEVWS1EzaFpoem1YQWY0aU5IUlZ3anFV?oc=5",
+   "link_type": "google_redirect",
+   "source": "噓！星聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-16T22:49:09+08:00",
+   "date": "2026-12-16",
+   "time": "22:49",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "70e757e2a7fd",
