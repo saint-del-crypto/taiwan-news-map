@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "count": 751,
+ "count": 752,
  "events": [
   {
    "id": "049f83d3e3f5",
@@ -1009,6 +1009,27 @@
    "lng": 118.3767,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "e1e6304f5ba9",
+   "title": "每年給兒子22萬！76歲母親想留養老金砍半 反被要求1事嚇到了",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQX0tkdE1vcTE3dUQzcWl3bHJsa255OC1vX2hGZnU1QzRhUnVlNk1fVTNZY2F1emRHOHlmU2FhSGduZ1Rib21jSHhxOVNnT1dZSFVJTUxFcUxtNmRuMzRyVWR4N0k0VV9nbmx6YnUya2haaFlqWGhBRThwVTB6SVg1SWJqanNsUHpYMUtVaTFPVURxSzFfZGV5dkg2d2JMdlBFWU1FZ2N1WENKX3lHQXkwQjV3SFJhWUhjcDRJaG9LN3VCWTVVNG14SFNmY0t0WGFHZnc2RXU0dV9oc29BXzQ5VENfYTlWdU1lOU4yOXQ5LWY3UFJKU3NWYVZNS2diN0dfTEs4Z0dhMlFxTTRsaktTb3R2VU9OWGdaVjQ2ZGFqNlJWOHJYd3lQSno1WVVrRU44OE15REJqOUpWWjFtOGRIb0I3SThCQWgtVV9rckNMZ0lLWHcyOHNuWlB3TVBNQ1hjd1VSTzFCMW9FWnk1N1RURTRvYTFEaFRpUE5wYQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-17T21:28:00+08:00",
+   "date": "2026-12-17",
+   "time": "21:28",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "5e0d80fcb4ec",
