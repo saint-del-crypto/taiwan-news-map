@@ -1,6 +1,6 @@
 {
  "date": "2026-12-17",
- "count": 750,
+ "count": 751,
  "events": [
   {
    "id": "049f83d3e3f5",
@@ -12426,6 +12426,27 @@
    "lng": 120.6736,
    "geo_precision": "city",
    "geo_basis": "summary"
+  },
+  {
+   "id": "e69ba9dd252b",
+   "title": "中方稱川普不支持台灣領導人！美官員反駁",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQNWY4bTNJTU51MFhqaTBiTU0ydS1WRVNZaTlhN2pUb1BaUVBvc0JMVDlkYlpFUk4xWnEyMVpLMzMzNHdibS1nY3h1V1J5SzVtODNwTk1uZEhldFJYa1NUV09RbWQ3TTd2RFI2V1dKQ1BUT0Q4U2N2WVJfbVF4cEhadDN5TUdna0hPVDQzaDBHQVZMN3ctR1hOclZtSzdrR2xvOFNGSXp3U0h3X1VQd0NPeTB6NU1US3pEUnQxU2VWNnl2Z1FTbjQyb0pJWG50VHJRamN2em1fTEw1NGIwZEdGbEFQWUo4Uk9NY0ItOW94enhUSnBaNi13QTJnOGhwQXd2MUhtU25Ha2JJRkRYZkRuSmJwaE5vQWJGdFA3eU9ZWEhKcFhTOVpDUXpKazY?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-17T10:56:03+08:00",
+   "date": "2026-12-17",
+   "time": "10:56",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "8070dc3f111d",
