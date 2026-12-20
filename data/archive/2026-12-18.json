@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "count": 671,
+ "count": 673,
  "events": [
   {
    "id": "99146bf9d580",
@@ -665,6 +665,27 @@
    "published_at": "2026-12-18T21:15:02+08:00",
    "date": "2026-12-18",
    "time": "21:15",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "8b98757bee3a",
+   "title": "幾乎不含鐵的恆星DESI 1917鋇含量卻超出超新星模型預期– 馬丁西德雜誌",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ093NThUbXR0WlNPY3NkaFdEdkpScVRSeUwxekR3WDR4dTRqWVA3bHN6T1UtcjBpOUhGcmtYQzNpUDVoeTAwclBJbU0tVmdqZzdSYVp0X3k3b0c0Vk16bXpjRU5wR0hMd1dtakhZVnA3VXZxaVRNckxzTDJVRWlVSS1BZjBwZFhpUU5oS0dNV0ROdWNhem1kb2VkY0FCb1daVDFfeVpBUXQyNlJNbnVCSk5uREV5Z2lRaHhId3R2SUE?oc=5",
+   "link_type": "google_redirect",
+   "source": "Martin Cid Magazine",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-18T21:12:36+08:00",
+   "date": "2026-12-18",
+   "time": "21:12",
    "rank": 3,
    "region": "全國",
    "county": "全國",
@@ -7382,6 +7403,27 @@
    "lng": 121.5654,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "165ee8e871f0",
+   "title": "NBA／19歲佛雷格大三元寫歷史 詹姆斯盛讚：我是忠實粉絲",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByZDBBREliRWhtVkhsY2ViUWdmXzNrdnV5bEEtanRPZ08zZUJSNUtnaXFhWllZRWY4NjdMd1l0MkpkVGhQeE5VbnMzNGozNVE10gFWQVVfeXFMUHhGdzVWODFFU20ydU5reUdKaXBXZThDTXc5QVFydndyRXJlQkNsZFk1LTREa211emlZWWp3alVKeFdMa2h4eG51VU9DbDc3VmIydV9xOFE?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-18T15:10:11+08:00",
+   "date": "2026-12-18",
+   "time": "15:10",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "0906214fc5ba",
