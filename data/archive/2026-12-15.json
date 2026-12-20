@@ -1,6 +1,6 @@
 {
  "date": "2026-12-15",
- "count": 7,
+ "count": 6,
  "events": [
   {
    "id": "402a8fe2f1f4",
@@ -119,27 +119,6 @@
    "published_at": "2026-12-15T11:25:11+08:00",
    "date": "2026-12-15",
    "time": "11:25",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "fbd8c8bb481e",
-   "title": "福斯德勒斯登廠轉型晶片設計中心 布局智慧駕駛",
-   "summary": "德國汽車大廠福斯位於德勒斯登的「透明工廠」，停止整車生產近1年後迎來新任務。福斯宣布，將在當地設立車用晶片設計中心，集結數百名研發人員，開發智慧駕駛及人工智慧（AI）應用所需晶片。",
-   "link": "https://www.cna.com.tw/news/ait/202612150027.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-15T08:57:23+08:00",
-   "date": "2026-12-15",
-   "time": "08:57",
    "rank": 0,
    "region": "全國",
    "county": "全國",

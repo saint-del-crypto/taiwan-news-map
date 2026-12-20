@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "count": 447,
+ "count": 448,
  "events": [
   {
    "id": "da87ed644542",
@@ -388,7 +388,7 @@
    "link_type": "direct",
    "source": "中央社",
    "sources": [],
-   "category": "生活",
+   "category": "財經",
    "published_at": "2026-12-19T22:03:24+08:00",
    "date": "2026-12-19",
    "time": "22:03",
@@ -2903,6 +2903,27 @@
    "geo_basis": null
   },
   {
+   "id": "fe16d3e0527e",
+   "title": "富邦U18青棒賽》新北藍在大雨中締造9連霸 教頭感觸很深！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KeW1idVNBOEtJVGdud29velpQNjZramdtY0ZPbm56T2ktbkY5XzhOMkJ5T0NWVFJHSXJTd1ZEZUJaOXBNc0tJRWs5a3pRRmZsY05PTWxrUXoyT1JqN1ZlWdIBZkFVX3lxTE1wbm8wM29ieEc5WVV0VkRFUXBBTDdzZmRMUFdPUl9ZNExuVWFtZUloMWhmTmt5Y1VCeDR5UDV2cG1WTzlXQnRvbENDbFVvQUZOOURBWlhFUTB0MnpVSDdhSWxBVFJwUQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由體育",
+   "sources": [],
+   "category": "生活",
+   "published_at": "2026-12-19T16:23:00+08:00",
+   "date": "2026-12-19",
+   "time": "16:23",
+   "rank": 3,
+   "region": "新北市",
+   "county": "新北市",
+   "matched_keyword": "新北",
+   "lat": 25.0169,
+   "lng": 121.4628,
+   "geo_precision": "city",
+   "geo_basis": "title"
+  },
+  {
    "id": "74857787c97c",
    "title": "嘉義市國際管樂節踩街 雨水澆不熄圍觀民眾熱情",
    "summary": "2026嘉義市國際管樂節踩街今天登場，來自日本、美國、馬來西亞等國際團隊，與全國各地學校樂旗隊、國軍樂儀隊及在地團隊接力行進，雖然天空飄著雨，未澆熄民眾觀看熱情。",
@@ -2931,7 +2952,7 @@
    "link_type": "direct",
    "source": "中央社",
    "sources": [],
-   "category": "生活",
+   "category": "政治",
    "published_at": "2026-12-19T16:06:13+08:00",
    "date": "2026-12-19",
    "time": "16:06",
