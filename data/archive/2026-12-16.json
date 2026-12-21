@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "count": 3,
+ "count": 2,
  "events": [
   {
    "id": "254cea1bd7e1",
@@ -22,27 +22,6 @@
    "lng": 120.302,
    "geo_precision": "district",
    "geo_basis": "title"
-  },
-  {
-   "id": "60f1748f8ac2",
-   "title": "日本4艘金剛級神盾艦延後除役 台灣重啟6千噸神盾艦計畫加速追趕",
-   "summary": "",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HdWtUTkFzbVd1Z2pIS3hBalRrVUtDTGVVS2VCZUEwdC1yZVRNQ2tKcDNsdjB5aHBmODN6UnV5WWVkX2tyc1gweWY4bGVmbjF3RG82VThqN0YxYmRXc1VTTNIBZkFVX3lxTE81bzlpRkgySk1CeGpBQ3MxUTRuRnJsVGE0ZWc0X0ZJcXIyOXI5NTJrTlJyOG4tUmEtUXNRZy1TNXlqeFJURXlsVjhkUExRTUtZZ0FvZ3FJQXEwazZMVlpUMV9aS2FYdw?oc=5",
-   "link_type": "google_redirect",
-   "source": "自由軍武頻道",
-   "sources": [],
-   "category": "國際",
-   "published_at": "2026-12-16T09:00:00+08:00",
-   "date": "2026-12-16",
-   "time": "09:00",
-   "rank": 3,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
   },
   {
    "id": "cf9fdb266c66",
