@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "count": 378,
+ "count": 379,
  "events": [
   {
    "id": "e923a8c0b46e",
@@ -4219,6 +4219,27 @@
    "date": "2026-12-21",
    "time": "14:04",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "ebbb6393c043",
+   "title": "AI 霸總短劇席捲全球：為何疲憊的現代人，渴望一場「絕對偏愛」？",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KdTRrdTY2Szd4cEZ5QWxfNmdWeGtRUmdxZHRDeVZRY2U1NGxjSWIzMmw4dF80ckZOSHlBXzVvaDdXZlpabEJINWhTbmxSb1Bqb2IzLUhfMVlGZkdqbFlZbnluVG4yQdIBa0FVX3lxTE9HNGMyRmhnRk1SSS1DNUFlTnhFMDAxS0hUb0trWHNHTl9GRDBNeXBLblFjaWsydXRkb0t6Tk80OW1ENEF2Y1RtM0xuRFl4YnZmQ1VybTBOdXJFMFN2d1lOM201MDNUYnNTTkZV?oc=5",
+   "link_type": "google_redirect",
+   "source": "轉角國際udn Global",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-21T13:40:13+08:00",
+   "date": "2026-12-21",
+   "time": "13:40",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
