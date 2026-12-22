@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "count": 376,
+ "count": 378,
  "events": [
   {
    "id": "e923a8c0b46e",
@@ -1164,9 +1164,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612210299.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-21T22:06:56+08:00",
    "date": "2026-12-21",
@@ -2027,7 +2025,7 @@
   {
    "id": "8efb6b8b0c0f",
    "title": "朝野立委擬修法防選舉照片落差 內政部：深偽影音一併納參考",
-   "summary": "今（2026）年九合一選舉期間，有部分候選人在選舉公報的照片遭質疑與本人出現落差，朝野立委研擬提出《罷免法》相關修法，民進黨立委邱議瑩主張，公報應採登記前6個月內近照，而且禁止AI生成或合成，國民黨也表態支持，但也認為如何證明恐怕成了挑戰。內政部長劉世芳今（21）日表示，會與中選會審慎研議，將深偽影音等影響選舉或選務公正性的議題一併納入參考。",
+   "summary": "今（2026）年九合一選舉期間，有部分候選人在選舉公報的照片遭質疑與本人出現落差，朝野立委研擬提出《選罷法》相關修法，民進黨立委邱議瑩主張，公報應採登記前6個月內近照，而且禁止AI生成或合成，國民黨也表態支持，但也認為如何證明恐怕成了挑戰。內政部長劉世芳今（21）日表示，會與中選會審慎研議，將深偽影音等影響選舉或選務公正性的議題一併納入參考。",
    "link": "https://news.pts.org.tw/article/840982",
    "link_type": "direct",
    "source": "公視",
@@ -3264,6 +3262,27 @@
    "geo_basis": "title"
   },
   {
+   "id": "59c01ae9573b",
+   "title": "2026 Yahoo十大熱門戲劇TOP10！《蘭香如故》第四，《逐玉》第二，冠軍確實超好看！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE00UkFDSnlRcG9iX0NuVm15ZVF6YzhScDEwZmh3cW1OT05uZ3NuZDV5ZUlNRDVSREJtRWNQTWxFdHVhWm5VcE1JdkxRMjDSAVJBVV95cUxPVlNQS2tGeF9ucWktYS1zaUdPc2M1T1pMY19Cc2JHSU5tSkV1OU5GQjdoWTlINlk4ck5XVDgzdUc2Z09vdUFVajBWdFVONmNMUHRR?oc=5",
+   "link_type": "google_redirect",
+   "source": "BEAUTY美人圈",
+   "sources": [],
+   "category": "娛樂",
+   "published_at": "2026-12-21T17:00:00+08:00",
+   "date": "2026-12-21",
+   "time": "17:00",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "d437d4c57be2",
    "title": "北市國小5學生遭虎頭蜂螫傷 動保處安排摘除蜂巢",
    "summary": "台北市大同區延平國小今天發生蜂螫事件，5名學生受傷、意識清楚，消防局獲報後協助送醫治療。動保處表示，經確認為虎頭蜂巢，已安排蜂巢摘除作業。",
@@ -3381,6 +3400,27 @@
    "date": "2026-12-21",
    "time": "16:38",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "835512c4bb49",
+   "title": "陳奕迅邀王菲重錄〈因為愛情〉被打槍！觀眾偷拍演出直接報警處理",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPSVNGaTlkTDRTMTBPeFA5ck5UY3FDV3BrZ2hFZFlqb0ZnNHo5Qm95QUY5a1FyaW0tTUFpMGltazhPckgwNFhQbUQwbEtMSFpPOWIxeGswRHA1Q3JkeVpUanlBWnNRd2trVHFrd1M4UUloOHFzT3l5eDRuaTU4RHVhTVEzZ3NYWGZlekVCODNDTVJKNGlUTlJHYWRLT1FJME1rZlFySWZHNkpfOFExM09GSFlHUFFZUlpzem95VDNSdUdhZl9wTzNNRF9iMTRmMFRhNlRqZVAxY0V0QU8teW9lQzNyNS04dWZkcFJiS2tYcG1EdERLaFBOa2lqNXhvY0Q1aW9FUjhrOXplRFgxcHZseDNQb2Zkejc2cmJkbW1GaUE2dW1BREEyRHNBYWM5Y0lqYTJzcXN1VWlMTkR5dnIxZXR1SlN6TUlsMjVMeUlOOGZjUTlwc2F4M0JkMUNSTWM2WWY1dnNyZEVyTHpUc2otX3h0WGIteXBQU01YYlU4SEtXNHFZUU5jRWNOc18xdWFLelZnTUhaTXRFTE1DRVNsOXBGdXJMS1JONDd0VWs3LVJKQ0Zia0RLQXdFOA?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-21T16:32:42+08:00",
+   "date": "2026-12-21",
+   "time": "16:32",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,

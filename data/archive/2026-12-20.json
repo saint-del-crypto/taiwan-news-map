@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "count": 330,
+ "count": 331,
  "events": [
   {
    "id": "6011ada98a8d",
@@ -6473,6 +6473,27 @@
    "published_at": "2026-12-20T09:24:16+08:00",
    "date": "2026-12-20",
    "time": "09:24",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "ffbe406e9eff",
+   "title": "美媒：AIT電文點名這家台灣公司 涉逾2億美元輝達晶片走私",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5YMkZ0LXh3SHhwRF9XVTBqQ2Rwa0Q3MWRnbEJZcGZOeDZ2TVlwOUZWeng0WlowemdTU2UyRld0NlIxeVJla3Rxamlqbkh3bWJD0gFWQVVfeXFMTkdaeFJPaG55ckRoMF9Na1VVTkNMLWoxa0Ztdy1xSjVvem94a0hhbHEwRV9xN3FySFFjRjBQM3dSZTVHczRtYnZVMktkSlBLdXYzMC1GQ1E?oc=5",
+   "link_type": "google_redirect",
+   "source": "udn",
+   "sources": [],
+   "category": "科技",
+   "published_at": "2026-12-20T09:09:36+08:00",
+   "date": "2026-12-20",
+   "time": "09:09",
    "rank": 3,
    "region": "全國",
    "county": "全國",

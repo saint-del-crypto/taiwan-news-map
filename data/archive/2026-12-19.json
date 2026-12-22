@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "count": 448,
+ "count": 449,
  "events": [
   {
    "id": "da87ed644542",
@@ -22,6 +22,27 @@
    "lng": 121.823,
    "geo_precision": "district",
    "geo_basis": "summary"
+  },
+  {
+   "id": "f186c3a76549",
+   "title": "PlayStation.Blog 2026年度遊戲獎公布！19部門票選結果出爐，日本Fami通電擊遊戲獎同步開放投票！",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VX1hwZ1psYmstaFZ4TzI3UUNQQmltY29IWlZLWExUamMyREVqU255bExORUNBZlVKdmlScVpaR21XMEdyVklkbVI3S1Y?oc=5",
+   "link_type": "google_redirect",
+   "source": "JUKSY 街星",
+   "sources": [],
+   "category": "科技",
+   "published_at": "2026-12-19T23:33:50+08:00",
+   "date": "2026-12-19",
+   "time": "23:33",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "96c25d02f885",
