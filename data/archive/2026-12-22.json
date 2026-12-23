@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "count": 433,
+ "count": 434,
  "events": [
   {
    "id": "50c3768960ef",
@@ -4451,6 +4451,27 @@
    "published_at": "2026-12-22T14:21:05+08:00",
    "date": "2026-12-22",
    "time": "14:21",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "fe41eef1455d",
+   "title": "為何針對印尼移工？媒體人預告下一集：鬧半天，原來是在幫中國人找工作",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lajcxejFUQU5oUFpTVVZsY3lveE9IdTk2cTBaeTlwY293VW9nTjBSWldYV0lJUjU2WVdLOW5jX3VETGtVbDVwNNIBTEFVX3lxTE15Sk5xWFpHQ2pUdlpkTTlqNzM4YWYzb080QWxPcGV0ZlBMX2NsNUhWVF9xWE9UYUFPV1Q2Y29RTlI5RXFQMTN6cGhKaVY?oc=5",
+   "link_type": "google_redirect",
+   "source": "三立新聞",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-22T14:18:00+08:00",
+   "date": "2026-12-22",
+   "time": "14:18",
    "rank": 3,
    "region": "全國",
    "county": "全國",

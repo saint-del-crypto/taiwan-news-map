@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "count": 380,
+ "count": 381,
  "events": [
   {
    "id": "e923a8c0b46e",
@@ -4281,6 +4281,27 @@
    "published_at": "2026-12-21T13:39:52+08:00",
    "date": "2026-12-21",
    "time": "13:39",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "dc1c450a6b76",
+   "title": "守住非核三原則之後：2026年版安保三文書拍板定案，「例外狀況」真的有利嗎？",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE90c0s1Uml6VTlKcE96SnBzcUR5d0hpVUlLRXQzYnVvU3ZETmI5dm1SaTdUWkg4UkU1RzhVUk5XcXlkQ09qUzhOQjJBT0pROFJtSEpTb2k1Ym1ZN3lWLWljZ3VUQkVTY1BxcjFkTDljY0VnNzZkUGVj0gFrQVVfeXFMTnRzNnNjU2RBXzBuZ3k2ZXJ2NTZBS053a2QxdXd3OUdLQnJ0TFo5THVoQUtJM2JodXV6ejkzNHltWmxzQzl5U3huQ2psR1g5MkZERkxlVENVMUdoUzFlRmVPVHhwcW5EUWJFTEE?oc=5",
+   "link_type": "google_redirect",
+   "source": "轉角國際udn Global",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-21T13:27:05+08:00",
+   "date": "2026-12-21",
+   "time": "13:27",
    "rank": 3,
    "region": "全國",
    "county": "全國",
