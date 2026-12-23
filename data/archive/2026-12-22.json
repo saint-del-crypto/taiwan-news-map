@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "count": 431,
+ "count": 433,
  "events": [
   {
    "id": "50c3768960ef",
@@ -114,9 +114,7 @@
    "link": "https://www.cna.com.tw/news/aloc/202612220322.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "地方",
    "published_at": "2026-12-22T23:40:20+08:00",
    "date": "2026-12-22",
@@ -347,9 +345,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612220320.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-22T23:01:15+08:00",
    "date": "2026-12-22",
@@ -454,9 +450,7 @@
    "link": "https://www.cna.com.tw/news/acn/202612220319.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "科技",
    "published_at": "2026-12-22T22:57:13+08:00",
    "date": "2026-12-22",
@@ -855,9 +849,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612220315.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-22T22:29:02+08:00",
    "date": "2026-12-22",
@@ -1088,9 +1080,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612220311.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-22T22:14:53+08:00",
    "date": "2026-12-22",
@@ -2796,7 +2786,7 @@
    "link_type": "direct",
    "source": "中央社",
    "sources": [],
-   "category": "財經",
+   "category": "政治",
    "published_at": "2026-12-22T19:29:31+08:00",
    "date": "2026-12-22",
    "time": "19:29",
@@ -3069,7 +3059,7 @@
    "link_type": "direct",
    "source": "中央社",
    "sources": [],
-   "category": "政治",
+   "category": "地方",
    "published_at": "2026-12-22T19:09:11+08:00",
    "date": "2026-12-22",
    "time": "19:09",
@@ -3452,6 +3442,27 @@
    "date": "2026-12-22",
    "time": "18:06",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "44c518ae8bcc",
+   "title": "強度逼近寒流！聖誕連假斷崖式降溫「只剩8度」 降雨熱區出爐",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1MS21QeTJBN0paRW11NEJGUXdXVkxzSEMxcmpka3oydUxfMGpGTkcxQU1Id01oaElEVnBWZmNaYnhTcVBTQzVwYdIBTEFVX3lxTFA4cW81aGFoMXVVQlBYSDFNR29nVTVtZmFFZkUtNDVtYlh5QURMalVxbjVPakpRTmdlWTVSRGxCcFRSeExpcmd0RTVYaUI?oc=5",
+   "link_type": "google_redirect",
+   "source": "三立新聞",
+   "sources": [],
+   "category": "生活",
+   "published_at": "2026-12-22T18:06:00+08:00",
+   "date": "2026-12-22",
+   "time": "18:06",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
@@ -5517,6 +5528,27 @@
    "matched_keyword": "金門",
    "lat": 24.4493,
    "lng": 118.3767,
+   "geo_precision": "city",
+   "geo_basis": "title"
+  },
+  {
+   "id": "938bba7922f2",
+   "title": "參加台北馬拉松！張景森微腹瀉 轟：別把即期品放進完賽禮 | 政治快訊 | 要聞",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAxc2VQTnFGaW02TWRwZk0tUVFfQ0pPNWFVSGVjMmQ2ell2cDFuVEVYQTJnTi1RUlRpalUwdWo2YUYtcG1pT21TVUVienA?oc=5",
+   "link_type": "google_redirect",
+   "source": "NOWnews今日新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-22T13:32:43+08:00",
+   "date": "2026-12-22",
+   "time": "13:32",
+   "rank": 3,
+   "region": "台北市",
+   "county": "台北市",
+   "matched_keyword": "台北",
+   "lat": 25.033,
+   "lng": 121.5654,
    "geo_precision": "city",
    "geo_basis": "title"
   },

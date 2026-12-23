@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "count": 379,
+ "count": 380,
  "events": [
   {
    "id": "e923a8c0b46e",
@@ -1930,6 +1930,27 @@
    "date": "2026-12-21",
    "time": "20:52",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "f6da330332a6",
+   "title": "何思慎專欄》高市的軍國大夢不敵民意現實- 時論廣場- 言論",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mZGtmeXllV29kWm52VFJHMFF4T0tnUVhmLWxmenZhTW1IcVFYdFdFMUkzTVJSSG9oS0dNa3VfTVBRejFnU0Zhbk1XckRBcTVobHp6M3d3U2VPUk9OQW10QzNZbjc4bEE?oc=5",
+   "link_type": "google_redirect",
+   "source": "中時新聞網",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-21T20:48:23+08:00",
+   "date": "2026-12-21",
+   "time": "20:48",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
