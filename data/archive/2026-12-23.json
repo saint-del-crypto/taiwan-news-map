@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "count": 425,
+ "count": 426,
  "events": [
   {
    "id": "e40fc97ad3fd",
@@ -4144,6 +4144,27 @@
    "lng": 121.7378,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "8881478a9105",
+   "title": "台股暴跌1396點！聯電只排第2外資賣超第1是「它」4天狠砍9.89萬張",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WM1lGRTJYMkNBWGRiTnVCQ0E3bFZ2cGt2ZlVtQmR1Q1BFeWJFbTBHWnczdmNZWkw5aGg4ZDdWNFd0Ql9oQy1UeUFXVnRjOG1vTXM4YXM4d1pJY0FhNlBB0gFkQVVfeXFMTlhkU19odjVwX0NXNFVnQ3NPcnpLQzFOQ0hDUUR2MVpOdHI2R1BZd1FJdHRuTFB3SGlRdl9LUHVGQnkwVXY2bnJINGRhbGVFQTdlOEtWd1NLd1VaZEpUSXZRNFgtWQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由財經",
+   "sources": [],
+   "category": "財經",
+   "published_at": "2026-12-23T16:44:19+08:00",
+   "date": "2026-12-23",
+   "time": "16:44",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "09074dd56b49",

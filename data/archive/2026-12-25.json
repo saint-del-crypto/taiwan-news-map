@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-25",
+ "count": 2,
+ "events": [
+  {
+   "id": "c2c421bd6c09",
+   "title": "獨家》高雄角頭PO早安圖下午遭狙殺亡 外籍軍團照扯出境外槍手疑雲",
+   "summary": "「12月20日運動完畢！」綽號「細漢達達」的高雄林姓角頭，20日遇害當天中午還照常傳送健身照給中部好友，沒想到下午就遭槍手當街狙殺身亡，巧合的是，昔日死對頭「大漢達達」李男當天…",
+   "link": "https://news.ltn.com.tw/news/society/breakingnews/5683249",
+   "link_type": "direct",
+   "source": "自由時報",
+   "sources": [],
+   "category": "社會",
+   "published_at": "2026-12-25T00:07:01+08:00",
+   "date": "2026-12-25",
+   "time": "00:07",
+   "rank": 1,
+   "region": "高雄市",
+   "county": "高雄市",
+   "matched_keyword": "高雄",
+   "lat": 22.6273,
+   "lng": 120.3014,
+   "geo_precision": "city",
+   "geo_basis": "title"
+  },
+  {
+   "id": "190ab9081526",
+   "title": "鄭麗文：國民黨要重返執政 絕不是變成第二個民進黨",
+   "summary": "國民黨主席鄭麗文說，有70位朋友成為國民黨「終身黨員」，國民黨不會辜負大家的一片心意，相信大家參加國民黨，不是希望國民黨成為一個為了奪權而不擇手段、沒有底線、喪失良知，甚至犧牲…",
+   "link": "https://news.ltn.com.tw/news/politics/breakingnews/5683245",
+   "link_type": "direct",
+   "source": "自由時報",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2026-12-25T00:03:36+08:00",
+   "date": "2026-12-25",
+   "time": "00:03",
+   "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  }
+ ]
+}
