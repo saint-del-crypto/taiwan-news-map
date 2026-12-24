@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "count": 2,
+ "count": 3,
  "events": [
   {
    "id": "2982d4fd7d98",
@@ -36,6 +36,27 @@
    "date": "2026-12-19",
    "time": "15:25",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "346c7117b86c",
+   "title": "大家都怕吃太鹹！研究揪另一飲食缺口不到1％成人吃到這個量- 尋夢新聞",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zNGtYTVNBdGJ1V3dnZ0lTdFdLdHZpUlpyMEFFTzRaTXY1YnpkcVFsZ091Ti13dVNndl9MVUkzVzBnS3V3R1h3NmdqWHZURVpIdnBLMldUbVhydw?oc=5",
+   "link_type": "google_redirect",
+   "source": "尋夢園聊天室",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-19T12:11:21+08:00",
+   "date": "2026-12-19",
+   "time": "12:11",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
