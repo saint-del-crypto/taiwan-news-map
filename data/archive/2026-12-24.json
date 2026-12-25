@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "count": 429,
+ "count": 431,
  "events": [
   {
    "id": "2236237e0b50",
@@ -6015,6 +6015,27 @@
    "geo_basis": null
   },
   {
+   "id": "27845b4f24a7",
+   "title": "網傳中國醫院爆滿疑「不明病毒」作祟 羅一鈞揭疫情現況",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBuR094NzlXZ0VoRkVOaThRSjY4NEdLb0V0MDVibWFGT0ZkR1l1azVMNkNJRF9hVTNvWHFBX0RNYXZRR0hkSnRwZXBvWGlFTHRxRi05OFlLZXFUVUg3YUtwRWk5RFjSAWpBVV95cUxQd3E3ZVR0RUJoQmZZaHYyZTktbGtNSVlFNDlQUFZXWERKcDhuaFE1YU84bDNuNlhpUW1MenhJS0ZWYUVjeUZhWHd3b2c2RG5uaTVrSktDdUxMNGY2ZjR2S3FMdGQ3UW1QYk1n?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由時報",
+   "sources": [],
+   "category": "生活",
+   "published_at": "2026-12-24T12:46:17+08:00",
+   "date": "2026-12-24",
+   "time": "12:46",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "d8c157ef6010",
    "title": "台中失智翁說不出姓名 員警正在查身分...女兒正好打來",
    "summary": "台中市石岡區發生一起暖心事件，一名高齡失智老翁外出迷途，癱坐路旁且無法清楚說出姓名及住家地址，所幸熱心民眾及時通報，石岡分駐所警員賴信宏獲報後立即到場關懷，並將老翁帶返分駐所安置。就在警方積極查證身分之際，老翁手機突然響起，接聽後竟是四處尋找父親的女兒，一通意外來電讓父女順利取得聯繫，也讓這場迷途事件有了溫暖的結局。",
@@ -6153,6 +6174,27 @@
    "date": "2026-12-24",
    "time": "12:43",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "2202fc9c6eb8",
+   "title": "退休長輩不出門！待在家「狂做這事」到凌晨 家人崩潰：真的會發瘋",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQVTdNc0s0M1RxeEJKd2swMUlrOXd3WC1selY0LTdBMlpfSVhwamNZRlJfYjdIeUdydTJIMU01MlYzeThhMEdxY2k5WXY5NnVqNHIwazN3ZmJPYUtWVVpaanB2Qk4zV19JdnpOWXFUY3NkNWFLclBBZ25wekI2NHI4X0QtcHFNZ2tuQTBFb1Q2cW9GS1VlZmdmRXNQYVUwQUtlZEVDcHlRQWVXajQ3dDh0RHhBTEw1S2dlSzE2cHVtdmhUWlBwaEx4Xzg3d0FyMmJtcm1jVWE1MG5yalBHbl9UVVVHdWlXbVVrRzJ1dHNRSjJveDdtM25wQXVLTU1DQXNYTDd2dDU5WWdIZnhpSUhtWGRSaGJFUzFqVjlLQVJkcEdIOHVNM2JDcVVoV1Jwb3ZudWlHeWl2TVVONy1hM1VXZEV3V2FpdjVJX3VZbW1sRnNhcnVW?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-24T12:42:28+08:00",
+   "date": "2026-12-24",
+   "time": "12:42",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
