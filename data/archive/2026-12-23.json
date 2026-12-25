@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "count": 426,
+ "count": 427,
  "events": [
   {
    "id": "e40fc97ad3fd",
@@ -162,6 +162,27 @@
    "date": "2026-12-23",
    "time": "23:38",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "7543dc380533",
+   "title": "《復仇者聯盟5》劇情太破碎，粉絲跪求加長版！但羅素兄弟導演堅決表示：現在上映的就是最終版",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HaTdsaVlhWjRvRmt0VDd2dnowN0lzRzh4bEhEVVJLcVJTR3hPUjU5LU1RWWJCSTRGS0dNLXFYb3Rod2RiZnhBSTlVX18?oc=5",
+   "link_type": "google_redirect",
+   "source": "玩具人 TOY PEOPLE",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-23T23:33:02+08:00",
+   "date": "2026-12-23",
+   "time": "23:33",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
