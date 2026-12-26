@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "count": 4,
+ "count": 3,
  "events": [
   {
    "id": "26e89aef2c76",
@@ -56,27 +56,6 @@
    "published_at": "2026-12-22T15:45:51+08:00",
    "date": "2026-12-22",
    "time": "15:45",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "7b36742af6b4",
-   "title": "OpenAI推頂尖AI模型計畫 限超微等特定企業搶先用",
-   "summary": "人工智慧（AI）公司OpenAI今天推出「航行者」（Voyager）計畫，讓超微等特定企業搶先使用比公開版本更先進的內部模型，首款GPT-Ada能自行設計晶片並控制機器人。",
-   "link": "https://www.cna.com.tw/news/ait/202612220025.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-22T09:12:32+08:00",
-   "date": "2026-12-22",
-   "time": "09:12",
    "rank": 0,
    "region": "全國",
    "county": "全國",
