@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "count": 365,
+ "count": 373,
  "events": [
   {
    "id": "2d3b39f2a8e6",
@@ -744,9 +744,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250241.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-25T21:49:18+08:00",
    "date": "2026-12-25",
@@ -1103,9 +1101,7 @@
    "link": "https://www.cna.com.tw/news/aloc/202612250236.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "地方",
    "published_at": "2026-12-25T21:11:05+08:00",
    "date": "2026-12-25",
@@ -1273,9 +1269,7 @@
    "link": "https://www.cna.com.tw/news/acul/202612250235.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "生活",
    "published_at": "2026-12-25T21:02:02+08:00",
    "date": "2026-12-25",
@@ -1323,6 +1317,27 @@
    "date": "2026-12-25",
    "time": "20:57",
    "rank": 1,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "d64214a72a57",
+   "title": "唐綺陽揭2027上半年星座運勢！2星座「年中大翻身」 有人財運拉警報",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5UTFRPMVctNF8xcWFkMDUyejJ2bW8yUi03dWlZWW1tMU10dUFvc3hZa0JjdnhGVS1wSGdlNVl0VUVxc1FScUxQTk5R0gFfQVVfeXFMUDE4TndZdTJ2MWo2RUsxdU1MNEVVajB5UFgwejBISmdPMGthbE5Zek1KOHdqakpKOUdySHJRc1NoRnZLeEduQS1WdTJtZWRjZWNPaFh5RVZrVXA5SDVfX2M?oc=5",
+   "link_type": "google_redirect",
+   "source": "娛樂星聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-25T20:57:13+08:00",
+   "date": "2026-12-25",
+   "time": "20:57",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
@@ -1443,9 +1458,7 @@
    "link": "https://www.cna.com.tw/news/ahel/202612250230.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "生活",
    "published_at": "2026-12-25T20:47:52+08:00",
    "date": "2026-12-25",
@@ -1634,9 +1647,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250226.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "ETtoday"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-25T20:27:43+08:00",
    "date": "2026-12-25",
@@ -2491,6 +2502,27 @@
    "geo_basis": null
   },
   {
+   "id": "1f0c20f0f3a0",
+   "title": "下個目標古巴？川普放話：數週內決定動武",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNWnZ0NkJ4bkdwTXFNWXFHdHdEWGpPdFBoR2JwRnJjYkcyLXd1aWdkall2THV0aGpxd2kzMWY0eVVXVjc1dGZFc0hESnhXaHhXV1dEMGZiR3huRVNMc1FUblhvXzNtVG1feS1fVEx0WFZ0OGNhQmQ0YjFxWGowM0JXNTRxc0RIU1BiN3ZuWklnU0cxY19HWlZIRFY2SUl0RDM4YWV4U2JjRzhralNnWEt4YjZLelg1TU40ZXRNUjRGMVlaTlY4VEt6SlZaSTBHWXZMTU8xQjhVTkpRQ2JfaXJhNmVjUldHcUNFUWg2ME5zczdyNXY2X2M0cnBQX3RRakhnYkFWUG9XYl95Q3FTRGc4UlJfQ3NGLTBxQ29YQWs5RGEyZw?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "國際",
+   "published_at": "2026-12-25T18:58:00+08:00",
+   "date": "2026-12-25",
+   "time": "18:58",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "a56dc7cb4110",
    "title": "新北小內閣30歲楊智伃最年輕 盼當橋梁擴展青年創業舞台",
    "summary": "新北市長李四川及各機關首長今天就職，新任局處長中最年輕為30歲的青年局長楊智伃。楊智伃表示，因年齡相近更能理解青年需求，盼成為橋梁讓政策走進青年生活、擴展創業舞台。",
@@ -2869,6 +2901,27 @@
    "geo_basis": "summary"
   },
   {
+   "id": "38d541935796",
+   "title": "女股神12月兩度加碼＋外資調高目標價台積電後市看俏- 國際",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14c2xFZ0dTTGdnYW50cXowQjNMbS1fYlg3TFdUcjlmeFlNNzAySVNuSFpQWkhLTERIQ3FnbTJIQkZnNGU5YnR1akkwTVZlcGNXeUl2NE9kUnJaUlIySjI0?oc=5",
+   "link_type": "google_redirect",
+   "source": "工商時報",
+   "sources": [],
+   "category": "財經",
+   "published_at": "2026-12-25T18:10:00+08:00",
+   "date": "2026-12-25",
+   "time": "18:10",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "ce33addc924c",
    "title": "地瓜",
    "summary": "",
@@ -2896,9 +2949,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250202.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "三立新聞"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-25T18:08:50+08:00",
    "date": "2026-12-25",
@@ -3045,9 +3096,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250199.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "中央社 CNA"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-25T18:01:44+08:00",
    "date": "2026-12-25",
@@ -3251,6 +3300,27 @@
    "geo_basis": "summary"
   },
   {
+   "id": "53edf623ee2e",
+   "title": "賴清德2028對決藍營5將民調全領先 醫預言「她」能反敗：會贏5到7百分點",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNS193anNZdFJfNURZd2JNZzRnb3lnYTdTYXJkRHNMVkFreUEzMEx4Y29qMk94MVRUVDd3Zktlc3R4cHh2MlNuWFlaWm95ZDZXYXJhMTgwVFVXZC1UOF9sSXZoUFRyQlhQT3A2Z1dabk1HemwzNm9iQUg5T1drUl9FcXhQOUt3MFZ5QkFFSVFjOHRFQkwxM2JJZXljWkdlTF9jRm1zQkxvTDNHQ2tpWllCNUdzWG1mSm1ldkVmZnJqdFdUQkpOUElidHJQQ1diWDVsTVE2SlI2YTMzMG9vdWJpQmF6UVdxb2hRY3FIM1RhZmtYaXVycFhGZjRBQlJXZEVkWXV4eHRBUGJqV0tyOXFWT2NDT1JjRTkxYXRCWFVsdEVwemJJSy1ZVXVKT2l2VjBLSTc0MzdEbHN4X1hpeHFYODBZWEpERGNsRk1fNU5LdnFVNmUzQ2IzdFBiXzR0Unk5QmhrZFR5Q1ZUOXMyUVVIS0h2cC13QkRldjhhMk51ZmtEUmhReUxxakhOeUM1eEppajNOR18xNEp1UQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-25T17:26:32+08:00",
+   "date": "2026-12-25",
+   "time": "17:26",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "2e56c2bebfa2",
    "title": "就職公布手機號碼「電話響不停」 劉建國無奈發聲：別再以測試方式撥打",
    "summary": "",
@@ -3404,9 +3474,7 @@
    "link": "https://www.cna.com.tw/news/aipl/202612250167.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "中央社 CNA"
-   ],
+   "sources": [],
    "category": "政治",
    "published_at": "2026-12-25T16:43:34+08:00",
    "date": "2026-12-25",
@@ -3988,6 +4056,27 @@
    "geo_basis": "title"
   },
   {
+   "id": "c30fb0f13bb7",
+   "title": "中職/韓援女神來一年就走？權喜原親曝「明年不練舞」 味全龍回應了",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNWZ3N0VYZTlvdGx0N0xqMlh6QUxZcUVkTmhaNWlnZnJaWkI4LWMxeEwxejFFMVdRdm9RRWx1RTN2Y0NNM0pJd0lYbm94ZV9sQnZYdWxLMVJSR0xiWW9wellSX1ZSVFNxdEtCbXV6OGYzNGkyZEJsOUlhNjhMTlFtZHlNZDNCczlaUHdCajZieDNYWTRLWUw0dkVaaWxQNWFhb0w2ejU3a19BTS1palJ4U0tXdllMMkFTbUM3eENwX3liOVNFZ1lnV2RqTXNkSWJ0X2REeTI0bTVaNFBxanJhUFBBX0FDUjVGcFYtRzhPb04yRmVhZ0Y3eG1md1NycUswRnNhRk8zQXlqenptUkMyTThoZ2NqRGJBeVI4N1lGQ0p5UkxLazE2NGRlZVVPVk41VzhhQkdEM1VUdncxUWZVNm1kb1VwRnpxM3ZSQmdrak1WZw?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo運動",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-25T14:49:12+08:00",
+   "date": "2026-12-25",
+   "time": "14:49",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "838d7a1c30d4",
    "title": "暗網傳售診所病患個資 石崇良：與數發部合作釐清真偽",
    "summary": "針對中國暗網論壇「長安不夜城」傳出台灣診所病患個資疑似外洩，衛生福利部長石崇良今天表示，已與數位發展部合作釐清資訊真實性，另告知國內醫療資訊廠商啟動內部安全性掃描。呼籲資訊廠商與診所合作，逐步轉向雲端防護，透過聯防機制提升資安。",
@@ -4196,6 +4285,27 @@
    "lng": 120.431,
    "geo_precision": "district",
    "geo_basis": "title"
+  },
+  {
+   "id": "29e91d7fa023",
+   "title": "劉德華唱到一半超大咖天后現身！手牽手繞場唱聖誕歌 妙語如珠全場笑翻",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQSHBNVUs3V0EtX05GYTl1aXc5RWlxWjFBNmVGRkFxdGxaZ01oZE5pX1BrQ1RrWnRCdzN2QzlmMFhESVdsM0xHSjB4RjVZb0E5OUZFeS1FWnd1LUE2MFQ5TE5ncHlaMUUzNHpOZjNUaTJ2elJpeHJYTFJhSWFLbTVkSzAzWEdiTjFraklNTUdxcGptbnd6ZzlEckNLTTNLRWV3YzQ3WEFIZXZGN3FsRkIweGhIYUpseVQ4VU15elU5NFNEd2Ewb2JHNU9ncEZTU2t4dm5MeU9ZWU0wVDRfUmVKeWtNLTVSYUpoWlg2aE9ZSmo5MkQwVExfbmV1UEthVjZGV2ltOC1qTjZlVmktQVlCUWhGZ0FqVVdSdTNxVEI1MlcwTVBtR0puUTZ5LTZWN2Q0SjZja2ZsVGxHUTR2aWx1dXVpdmgwN09PbFF4VUZCVXdzQnZqaHI5dzJsTV9FRi13cENjOGVZUjJsb3BpcElQQWMwV2FXSmhoajFmS3NTMkt6N09zZHJub2J0TDNIQmM1S1ZiYU9iYTJ6MGZjeDZSakFQU2ttaTNfOEpQcWdmUzFfaUhTS1V5TzNNaURrNU0?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-25T13:27:32+08:00",
+   "date": "2026-12-25",
+   "time": "13:27",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "75462bd7be53",
@@ -5025,9 +5135,7 @@
    "link": "https://www.cna.com.tw/news/asoc/202612250090.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "自由時報"
-   ],
+   "sources": [],
    "category": "社會",
    "published_at": "2026-12-25T12:52:47+08:00",
    "date": "2026-12-25",
@@ -5158,6 +5266,27 @@
    "published_at": "2026-12-25T12:29:27+08:00",
    "date": "2026-12-25",
    "time": "12:29",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "c5c6ccc6d103",
+   "title": "NBA／右手肘神秘傷勢難掌握？柯瑞：不確定是否缺席更多比賽",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1kWmgyR2xYLUx1MEI4c1liaG9vcjZmSExRblNCTEk4OVBfZk5NQkRVMTNpUTlPV19SZzhJal9MeHJSU0VTcGNyWTZuNWY4dkZq0gFWQVVfeXFMUG9vWUZzVms2MzlQT1FKMWhSdWIxNDBmVWlCWkEzUkJiNmFNbXVZelRlV3dDSUNESHFnZjA0aVZZWnY5NlVYZjBZVGl6SDB1MmRJeUstNWc?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-25T12:26:49+08:00",
+   "date": "2026-12-25",
+   "time": "12:26",
    "rank": 3,
    "region": "全國",
    "county": "全國",
@@ -7001,9 +7130,7 @@
    "link": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
    "link_type": "direct",
    "source": "中央社",
-   "sources": [
-    "中央社 CNA"
-   ],
+   "sources": [],
    "category": "科技",
    "published_at": "2026-12-25T09:52:30+08:00",
    "date": "2026-12-25",
@@ -7576,6 +7703,27 @@
    "date": "2026-12-25",
    "time": "01:43",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "b5146a3eb60b",
+   "title": "Netflix近5年「最高分」愛情古裝劇TOP10！《逐玉》6.4分落榜，《夢華錄》第2，它奪冠",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HNUVaS3hDNXQzZ1NNbUUzMlNfWU5IbVQ3OUdGbFY2SGNJeGpnMFNMYjRFa0VRZjZRbE1aZ2x2dC01Zk9rRnRRVFBTeErSAVJBVV95cUxNbzQ2TnJVSTZOSWgtUUFXZ3NtcFliUGd5dkdhQ2xoTnpuelNFcGsxbWJ4Y01MbDN3UHdJeXhRWXh6S1RDWU1lOTRlanZNTFFrZFdR?oc=5",
+   "link_type": "google_redirect",
+   "source": "BEAUTY美人圈",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-25T01:00:00+08:00",
+   "date": "2026-12-25",
+   "time": "01:00",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
