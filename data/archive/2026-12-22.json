@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "count": 3,
+ "count": 2,
  "events": [
   {
    "id": "26e89aef2c76",
@@ -35,27 +35,6 @@
    "published_at": "2026-12-22T17:05:47+08:00",
    "date": "2026-12-22",
    "time": "17:05",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "75a1bfc59867",
-   "title": "AI造AI時代將至 Anthropic估最快2027夏天實現",
-   "summary": "美國AI公司Anthropic內部估計，最快明年夏天就會出現達一定程度的「遞迴式自我改進」，屆時AI系統不需人類介入，也能自行開發並升級系統。",
-   "link": "https://www.cna.com.tw/news/ait/202612220173.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-22T15:45:51+08:00",
-   "date": "2026-12-22",
-   "time": "15:45",
    "rank": 0,
    "region": "全國",
    "county": "全國",
