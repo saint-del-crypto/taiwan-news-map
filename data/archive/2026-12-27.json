@@ -240,7 +240,9 @@
    "link": "https://news.ltn.com.tw/news/world/breakingnews/5685350",
    "link_type": "direct",
    "source": "自由時報",
-   "sources": [],
+   "sources": [
+    "中央社 CNA"
+   ],
    "category": "國際",
    "published_at": "2026-12-27T23:00:04+08:00",
    "date": "2026-12-27",
