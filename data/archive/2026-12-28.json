@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "count": 382,
+ "count": 381,
  "events": [
   {
    "id": "c10a5887569d",
@@ -4050,27 +4050,6 @@
    "published_at": "2026-12-28T13:38:00+08:00",
    "date": "2026-12-28",
    "time": "13:38",
-   "rank": 1,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "6c11966d1c3a",
-   "title": "股市震盪、通膨飆！12月購屋信心續悲觀 明年房市還藏「2大隱憂」",
-   "summary": "升息預期心理強，導致12月消費者購屋信心續築底？國立中央大學台灣經濟發展研究中心發佈最新消費者信心指數(CCI)，與台灣房屋集團合作調查的「購買房地產時機」指標，2026年12月調查結果為90.57點，較上月微減0.07點，仍落在100以下的悲觀區間。…",
-   "link": "https://estate.ltn.com.tw/article/29793",
-   "link_type": "direct",
-   "source": "自由時報",
-   "sources": [],
-   "category": "財經",
-   "published_at": "2026-12-28T13:37:24+08:00",
-   "date": "2026-12-28",
-   "time": "13:37",
    "rank": 1,
    "region": "全國",
    "county": "全國",

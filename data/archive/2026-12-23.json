@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "count": 2,
+ "count": 1,
  "events": [
   {
    "id": "d2604326ad6f",
@@ -14,27 +14,6 @@
    "published_at": "2026-12-23T14:40:34+08:00",
    "date": "2026-12-23",
    "time": "14:40",
-   "rank": 0,
-   "region": "全國",
-   "county": "全國",
-   "matched_keyword": null,
-   "lat": null,
-   "lng": null,
-   "geo_precision": "national",
-   "geo_basis": null
-  },
-  {
-   "id": "5dff05b17e66",
-   "title": "Meta：有惡意程式鎖定舊版iOS 籲iPhone用戶速更新",
-   "summary": "Meta安全團隊偵測發現，有人利用惡意程式攻擊有安全漏洞、使用舊版iOS系統的iPhone，這並非Instagram或Facebook（臉書）的安全漏洞；使用者只要瀏覽受感染的網站，即使沒有下載或點選任何內容，裝置也可能遭到入侵。",
-   "link": "https://www.cna.com.tw/news/ait/202612230103.aspx",
-   "link_type": "direct",
-   "source": "中央社",
-   "sources": [],
-   "category": "科技",
-   "published_at": "2026-12-23T12:17:15+08:00",
-   "date": "2026-12-23",
-   "time": "12:17",
    "rank": 0,
    "region": "全國",
    "county": "全國",
