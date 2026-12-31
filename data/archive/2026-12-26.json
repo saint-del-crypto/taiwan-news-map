@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "count": 2,
+ "count": 3,
  "events": [
   {
    "id": "e74857374323",
@@ -15,6 +15,27 @@
    "date": "2026-12-26",
    "time": "19:11",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "eae6200afc69",
+   "title": "美議員要求查星鏈對烏限速！馬斯克反嗆美國的叛徒：應查誰付錢給你",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5UMzlXTjlzREVwUmNsUUw2Qy1wMmRVb182T1Ric2t4Yy00WjQ1Z0EtWVUxYXp3ZTFjZkRCUHc4cTB1cVlGdkItQzEtWmROTC1I0gFWQVVfeXFMT1g2VGc3eDNrT0FWc0tNZ2V0cFdmSFZDUHdZYjhSelRBeW5fZmtOWFU0R0JXUDlxQmVOOHB2R3dPYndHYnVIOEtOb09waTR2VDhRa3E4bEE?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2026-12-26T09:15:17+08:00",
+   "date": "2026-12-26",
+   "time": "09:15",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
