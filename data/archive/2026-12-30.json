@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "count": 441,
+ "count": 442,
  "events": [
   {
    "id": "e3ebf26f7c05",
@@ -4554,6 +4554,27 @@
    "published_at": "2026-12-30T15:01:23+08:00",
    "date": "2026-12-30",
    "time": "15:01",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "7c40cd28f56e",
+   "title": "棒球》陳偉殷vs和田一浩、彭政閔vs橫田久則！西武獅台灣系列OB賽夢幻名單揭曉",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQeFo1cGhIYy00SGQ3M1ZpTmF6Qk5nQ2M4VllUX2s1NVlMMFhxakVHdmp4RGFDZ05tcTFXN1Q4djd2bi1SUlBkUGdzTUpaUnRjVnBtYzl1eDVMd0dDV2E2YdIBZkFVX3lxTFBxSVBESDcwaDBzbkVRekd5c1RNOXRNSXZRdzRabl9QdFIzUHMyU2c3ODZfZFdJMjVyT2Y4NWc4RDYwMWlmZi1GU1k4RVhDUGpWUktIcEVlV2xicmZSWE1jbnRBZmMxdw?oc=5",
+   "link_type": "google_redirect",
+   "source": "自由體育",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2026-12-30T14:55:00+08:00",
+   "date": "2026-12-30",
+   "time": "14:55",
    "rank": 3,
    "region": "全國",
    "county": "全國",
