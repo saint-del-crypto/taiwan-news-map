@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "count": 442,
+ "count": 443,
  "events": [
   {
    "id": "e3ebf26f7c05",
@@ -8811,6 +8811,27 @@
    "date": "2026-12-30",
    "time": "09:05",
    "rank": 0,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
+   "id": "919f35d06092",
+   "title": "吃蛋別把蛋黃丟掉！ 同樣18克蛋白質，「吃全蛋」肌肉合成反應更佳",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxNd0xFVDU4ZW9nVjlZMFdhX09PeXMzeEpzNWhGUThSVC1ldmRGVkpXME90ckJUcHU1b0pFS3Z3aTdwM0tPNjJhWXdEUEJndlZFSnE4RXR6VnNCVWV1LU5uYTJqNkNUNGdJNUQ5TGl3bllsY0NYSHVRUjN3T0tlWEV6NDhFUDRTTGN6OVlVWFRDSVk5NlB4OFAwaUZPMm5zTTFYZ2pYa0ZtX1h6NktQUlVwd3QtbGhFdjdFb09LT1lWOXZvVEJPRWJEOEpmYTRaLXk2OTFYaGJUT2g2cTdYa2pXMk9ZblZWbTU1UHF6T1J2NW5uTXhOaUJ2WnBSenpQZTZVWHZKNXdUNWpENERDVHVWTWdoa3VHdVhHcUloU2tfQmwyVWVKUHhXYndHYUg1OUVvWGI1T1hlR3dXMF9yREV4UmV5TTlqTkhfbl9Eal8tWkhNOFhtTmFaVkZXeEdudnNQQjA2bkNqdkY4cnI1eHdzUkFsUUxfV0tZVnc?oc=5",
+   "link_type": "google_redirect",
+   "source": "LIFE 生活網",
+   "sources": [],
+   "category": "焦點",
+   "published_at": "2026-12-30T09:00:00+08:00",
+   "date": "2026-12-30",
+   "time": "09:00",
+   "rank": 3,
    "region": "全國",
    "county": "全國",
    "matched_keyword": null,
