@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "count": 427,
+ "count": 431,
  "events": [
   {
    "id": "8299fe164c40",
@@ -2193,6 +2193,27 @@
    "geo_basis": "title"
   },
   {
+   "id": "3346af132fc9",
+   "title": "李中岑聲明不選立委 國民黨蔡宗豪願挑戰王義川：收到兵單就出戰",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JUjF1aWx3NWxWQ2V4NnhlcWNHZ0s1UUMzbDlfM0tsaFVsa3NSaXlzSGVBSlhObDdTajhqX3lzaTNoTnJ6UDhsUHdNVXZQZlZVNkZJ0gFYQVVfeXFMUEIxRlVleUZieThlVUVDeUEwLUFUeG11LXVOaWdiUlZ3SktfUUljNnRPMHFhaGZPdi1uWmk5SjFFNzZ0NDlFMS1GR2JvcHpYbnE3LURrYmtHMw?oc=5",
+   "link_type": "google_redirect",
+   "source": "UDN",
+   "sources": [],
+   "category": "政治",
+   "published_at": "2027-01-01T20:17:17+08:00",
+   "date": "2027-01-01",
+   "time": "20:17",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "1674f9224dcb",
    "title": "海拔才292公尺！花蓮部落附近驚見100公斤黑熊 遭套索困住",
    "summary": "花蓮縣卓溪鄉古風村元旦驚傳黑熊受困事件，一頭重達100公斤的成年公熊在海拔僅292公尺、鄰近部落的私有地遭套索困住。林業保育署花蓮分署1日下午1時左右獲報，村長陳孟謹也到場協助，黑熊順利獲救送醫。",
@@ -2548,6 +2569,27 @@
    "lng": null,
    "geo_precision": "national",
    "geo_basis": null
+  },
+  {
+   "id": "9a3e1da108db",
+   "title": "元旦連假首日晚間國5車多 宜蘭-頭城時速僅21公里 明留意16路段易壅塞｜不斷更新",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxNckxUY2hhUkJUalNnYWhDWmVrY0thbTkwYTVpUTJHN2RKNTdHN3NNRWxRbUJ3RkNfNHZyM0t2QURnQUxZZy1aUGFnYmJkN09remYwSUlZSjdGOEJSR3pXNDFPeFRVRGtwWVVSMkV2cnhLSkhDRnhxQ2txclVoYXlHTERNb0hWUXZTcENuOW5fYjNLUEl3YkhfRGdKVE9SeGF1RkJ4UWc1azJnRGQyQ0RzM1VoaG9YYlN5V2pVcW00TjBpVG9IZjFlSVlZMlBnbjI1YVF5SkhtR3VsajBVSE9sRjZtTUhVODBjTjdHMFkzZ0pINlNUdi1QMjdVcUl2eUVWWTFaLTRCS1JmdnJ6S1lIR0pEd0Q3SVI3N2kxQkhQeWZLR2NJeVhtS01WSWVldzlNb3AwUmV1LUFMd2FvcWhSOTdLbUVjejNibnNzNE16MWMxR1JPdlktMnAwTFlqQ2FwZ3RfWlZzMUlaV3puekJId0wxQTRZU3ZJaVNQaEhnVkZ2ZEtPcF9GbWNMREVQYUxwMWRhenFwREEwdXk2dW12ajREWnhoUGJjNFhtUXNDb212cGtoMVJzS2ZTeGh5VENQREhLeEhWaWRadlh4UHRlXzJPWmpQRnVzU0ZnMmlTNlVydnlOMlZZ?oc=5",
+   "link_type": "google_redirect",
+   "source": "Yahoo新聞",
+   "sources": [],
+   "category": "生活",
+   "published_at": "2027-01-01T19:21:39+08:00",
+   "date": "2027-01-01",
+   "time": "19:21",
+   "rank": 3,
+   "region": "宜蘭縣頭城鎮",
+   "county": "宜蘭縣",
+   "matched_keyword": "頭城",
+   "lat": 24.859,
+   "lng": 121.823,
+   "geo_precision": "district",
+   "geo_basis": "title"
   },
   {
    "id": "9d208cf5f334",
@@ -6613,6 +6655,27 @@
    "geo_basis": null
   },
   {
+   "id": "3ddfc0df1a5b",
+   "title": "NBA/湖人125億美元易主！巴斯家族內鬥落幕 庫許納正式接手",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13bjBmY0hnRDBuNzhqQXp3Q3BUeTlqZUNGZ0JjdXk1ZzlLSUNWTlBMRHZrMXB4MWZfMUZMbjVsdGtzU2g1U2IxcUJtck5tODI0RDZz?oc=5",
+   "link_type": "google_redirect",
+   "source": "中天新聞網",
+   "sources": [],
+   "category": "運動",
+   "published_at": "2027-01-01T11:08:44+08:00",
+   "date": "2027-01-01",
+   "time": "11:08",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
+  },
+  {
    "id": "e139c22cd3fb",
    "title": "日本來台短期研習生增 日圓貶值與海外物價上漲為主因",
    "summary": "日本來台留學的學位生近3年沒有太大變化，短期研習人數卻明顯增加。教育部分析主因是經濟因素，日圓貶值與海外物價上漲，與日本地緣、文化接近的台灣，比他國更具吸引力。",
@@ -6779,6 +6842,27 @@
    "lng": 120.6736,
    "geo_precision": "city",
    "geo_basis": "title"
+  },
+  {
+   "id": "323ba17ee5e5",
+   "title": "印控克什米爾雪崩：古雷茲村莊遭雪崩掩埋造成嚴重傷亡",
+   "summary": "",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iS2twemp1dWpTbUdIdU92UnJnMVdmZFNyVU9KY2Jpd1ZrOUFKQUpIOUdkelRvZFlneUhsSGYzTU9MY2RtR094Z0JVbzFWUmpnRzBCZHI5a3pPTGZoaDVBaDlhcG1UVW_SAWxBVV95cUxPSXl5Ny1kMjJWbW15U296YkFKaHU5M3NfZmZ1Wk52YnlWNmZBX2c0ODVWSldlcmhtTmQxOXFYX3VKaWNkZTFKelFONkFJRFhucllFeElUMHN0TWRKczdielpmMXh6SHYxTUtweTQ?oc=5",
+   "link_type": "google_redirect",
+   "source": "BBC",
+   "sources": [],
+   "category": "社會",
+   "published_at": "2027-01-01T10:41:40+08:00",
+   "date": "2027-01-01",
+   "time": "10:41",
+   "rank": 3,
+   "region": "全國",
+   "county": "全國",
+   "matched_keyword": null,
+   "lat": null,
+   "lng": null,
+   "geo_precision": "national",
+   "geo_basis": null
   },
   {
    "id": "74bf6f7c7dee",
